@@ -1,0 +1,64 @@
+package com.NextBase.ui.pages;
+
+import org.openqa.selenium.By;
+
+import org.openqa.selenium.WebElement;
+
+import com.NextBase.ui.base.projectSpecificMethod;
+
+public class ExclusiveOffersPage extends projectSpecificMethod {
+	public ExclusiveOffersPage () {
+		
+	}
+		public PDPPage522GWFullPackage Click522GWFullPackageViewDetails() {
+			WebElement ele1 = driver.findElement(By.xpath("(//a[@id='s-5a3f70cd-4502-4d52-a6c0-6f1d747d7a09'])[1]"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage522GWFullPackage(); 
+		
+	}
+		public PDPPage322GWFullPackage2 Click322GWFullPackageViewDetails() {
+			WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-1d805312-c6f7-4fec-80ab-5f93dd836ea5']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage322GWFullPackage2(); 
+		
+	}	
+		public PDPPage422GWFullPackage Click422GWFullPackageViewDetails() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-4bff8135-fcb3-4842-9ebc-867b1bfcf43a']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage422GWFullPackage(); 
+		
+	}	
+		public PDPPage622GWElitePackage Click622GWElitePackageViewDetails() {
+			WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-ab1984a5-19ea-463f-9e18-ec4f691ce9d5']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new  PDPPage622GWElitePackage(); 
+		
+	}		
+		public AddToCart ClickStartBuildingButton() {
+			WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-d811a14b-17c3-4cb6-81bf-6a664e5d0404']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new  AddToCart(); 
+		
+	}	
+		public ExclusiveOffersPage verifyExclusiveOffersPageisDisplayed() throws InterruptedException {
+			
+			boolean displayed = driver.findElement(By.xpath("//h2[normalize-space()='Save big with our exclusive bundles.']")).isDisplayed();
+			if (displayed) {
+				System.out.println("Exclusive OffersPage is Displayed");
+			}
+			return this;
+			}	
+		
+		public DashCamFeaturesPage ClickOnfeatures() {
+			WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Features']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new  DashCamFeaturesPage(); 		
+		
+		}	
+		
+		
+		
+		
+		
+		
+}

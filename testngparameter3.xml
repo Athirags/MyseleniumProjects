@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NextbaseusTestCases" verbose="5">
+ <parameter name="browserName" value="Chrome"/>
+<parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
+  <test thread-count="2" name="Test" >
+    <classes>
+         
+        <class name="com.NextBase.ui.tests.FrontAndRearProductAddTC001"/>
+
+       
+         </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" guice-stage="DEVELOPMENT" name="Failed suite [NextbaseUStestcases3]" parallel="classes">
+  <parameter name="browserName" value="Chrome"/>
+  <parameter name="URL" value="https://nextbase.com/"/>
+  <test thread-count="2" name="UITrial(failed)" parallel="classes">
+    <classes>
+      <class name="com.NextBase.ui.tests.AssistanceSupportTC016">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAssistanceSupportTC016"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AssistanceSupportTC016 -->
+      <class name="com.NextBase.ui.tests.SpecificationPageTC005">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runFrontAndRearSpecificationTC005"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.SpecificationPageTC005 -->
+      <class name="com.NextBase.ui.tests.FrontAndRearProductAddTC001">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFrontAndRearTC001"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FrontAndRearProductAddTC001 -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFrontAndRearViewDetailsTC004"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffersAddtoBundleTC009">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runExclusiveOffersAddtoBundleTC009"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffersAddtoBundleTC009 -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffers522GWFullPackageTC011">
+        <methods>
+          <include name="runExclusiveOffers522GWFullPackageTC011"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers522GWFullPackageTC011 -->
+      <class name="com.NextBase.ui.tests.SerchTC014">
+        <methods>
+          <include name="runSerchTC0TC014"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.SerchTC014 -->
+      <class name="com.NextBase.ui.tests.InstallationPageTC006">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runFrontAndRearInstallationTC006"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
+      <class name="com.NextBase.ui.tests.EasySetUpTC018">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runEasySetUpTC018"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.EasySetUpTC018 -->
+      <class name="com.NextBase.ui.tests.FrontAndRearAddBundleTC002">
+        <methods>
+          <include name="runFrontAndRearTC002"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FrontAndRearAddBundleTC002 -->
+      <class name="com.NextBase.ui.tests.RegisterTC008">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runRegisterTC008"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.RegisterTC008 -->
+      <class name="com.NextBase.ui.tests.UpgradeProductTC007">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runUpgradeProductTC007"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.UpgradeProductTC007 -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffers422gwFullpackageTC012">
+        <methods>
+          <include name="runExclusiveOffers422gwFullpackageTC012"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers422gwFullpackageTC012 -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffers322gwFullpackageTC013">
+        <methods>
+          <include name="runExclusiveOffers322gwFullpackageTC013"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers322gwFullpackageTC013 -->
+      <class name="com.NextBase.ui.tests.LoginAndAddAddressLogout">
+        <methods>
+          <include name="tc001" invocation-numbers="0"/>
+          <include name="EndBrowser"/>
+          <include name="setData"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.LoginAndAddAddressLogout -->
+      <class name="com.NextBase.ui.tests.AssistanceContactUsTC017">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runAssistanceContactUsTC017"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AssistanceContactUsTC017 -->
+      <class name="com.NextBase.ui.tests.AccessoriesAddToCartTC015">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runAccessoriesAddToCartTC015"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAddToCartTC015 -->
+      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAccessoriesAndViewDetailsTC014"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014 -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffers622GWElitePackageTC010">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFrontAndRearTC001"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers622GWElitePackageTC010 -->
+    </classes>
+  </test> <!-- UITrial(failed) -->
+</suite> <!-- Failed suite [NextbaseUStestcases3] -->
