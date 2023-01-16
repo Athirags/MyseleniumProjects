@@ -10,32 +10,32 @@ public class AccessoriesCollectionPage extends projectSpecificMethod {
 	public AccessoriesCollectionPage (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 public RearWindowCampdp ClickRearWindowCamViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-ddeeff44-078c-430e-bcc7-dfc437c38934']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-c60ae770-6b82-4618-82c5-c858996d18d4']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearWindowCampdp(driver);
 	}
 public RearViewCameraPDP ClickRearViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-f6a43583-feae-4885-92bd-bf45043f7e1a']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-f28e03cc-bd46-43ab-867e-c7dd8d8aa474']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearViewCameraPDP(driver);
 	}
 public CabinviewCamPDP ClickCabinViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-5304301c-cb0f-4caa-8da9-3ee36fe5d21b']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-70837a2f-20d1-45cc-9a44-20075f511551']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CabinviewCamPDP(driver);
 	}
 public CartPage ClickCabinViewCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("(//a[@id='s-63fcaa4b-7bf9-406c-9700-b6c4504a70e4'])[2]"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-6b7109e8-611f-4350-a1a6-9f05a53fd265-atc-btn-wrapper']//a[@id='s-6b7109e8-611f-4350-a1a6-9f05a53fd265']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}
 public CartPage ClickRearWindowCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("(//a[@id='s-59ecee0a-2336-4843-9245-248e9262752b'])[2]"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-81773d70-4528-497b-88b6-c7aa90ee154a-atc-btn-wrapper']//a[@id='s-81773d70-4528-497b-88b6-c7aa90ee154a']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}
 public CartPage ClickRearViewCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("(//a[@id='s-a3f6625e-a9a8-4105-96af-2702fb5ed134'])[2]"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-bfca0ba0-e15b-46d3-a611-80bf6ab27d71-atc-btn-wrapper']//a[@id='s-bfca0ba0-e15b-46d3-a611-80bf6ab27d71']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}

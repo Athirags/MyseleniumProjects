@@ -7,26 +7,12 @@
     <classes>
       <class name="com.NextBase.ui.tests.LoginAndAddAddressLogout">
         <methods>
-          <include name="tc001"/>
+          <include name="tc001" invocation-numbers="0"/>
           <include name="EndBrowser"/>
           <include name="setData"/>
           <include name="StartBrowser"/>
         </methods>
       </class> <!-- com.NextBase.ui.tests.LoginAndAddAddressLogout -->
-      <class name="com.NextBase.ui.tests.RegisterTC008">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-          <include name="runRegisterTC008"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.RegisterTC008 -->
-      <class name="com.NextBase.ui.tests.SpecificationPageTC005">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="runFrontAndRearSpecificationTC005"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.SpecificationPageTC005 -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NextbaseusTestCases] -->

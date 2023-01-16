@@ -9,7 +9,7 @@ public class FooterBussiness extends projectSpecificMethod {
 	@Test
 	public void runFooterBussiness() throws InterruptedException{
 		
-		new NextBaseusHomepage(driver).ClickFooterFleet().Verifybussinessandfleetpageisdisplayed();
+		new NextBaseusHomepage(driver).ClickFooterFleet().Verifybussinessandfleetpageisdisplayed().clickAutomotiveDealership().VerifyAutomativedealershippageisdisplayed();
 		
 		
 	}

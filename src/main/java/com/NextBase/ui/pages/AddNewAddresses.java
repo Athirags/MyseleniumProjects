@@ -44,8 +44,8 @@ public AddNewAddresses SelectCountry() {
 }
 
 public AddNewAddresses SelectState() throws InterruptedException {
-	Thread.sleep(4000);
-	WebElement select2 = driver.findElement(By.xpath("//select[@id=\"FormField_12_input\"]"));
+	Thread.sleep(3000);
+	WebElement select2 = driver.findElement(By.xpath("//input[@id='FormField_12_input']"));
 	select2.sendKeys("Kerala");
 	return this;
 }

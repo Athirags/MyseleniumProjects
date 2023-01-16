@@ -18,5 +18,9 @@ public class BussinessAndFleetDashCamPage extends projectSpecificMethod {
 		return this;
 		}
 	
-	
+	public Automativedealership clickAutomotiveDealership() {
+		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Automotive Dealership']"));
+		driver.executeScript("arguments[0].click();", findElement);
+		return new Automativedealership(driver);
+		}
 }
