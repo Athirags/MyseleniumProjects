@@ -6,7 +6,7 @@
   <test thread-count="2" name="Test" >
     <classes>
          
-      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014"/>
+        <class name="com.NextBase.ui.tests.LoginAndAddAddressLogout"/>
 
        
          </classes>

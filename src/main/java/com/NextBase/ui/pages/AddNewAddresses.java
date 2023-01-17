@@ -3,6 +3,7 @@ package com.NextBase.ui.pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.remote.RemoteWebDriver;
+import org.openqa.selenium.support.ui.Select;
 
 import com.NextBase.ui.base.projectSpecificMethod;
 
@@ -45,9 +46,9 @@ public AddNewAddresses SelectCountry() {
 
 public AddNewAddresses SelectState() throws InterruptedException {
 	Thread.sleep(3000);
-	WebElement select2 = driver.findElement(By.xpath("//input[@id='FormField_12_input']"));
-	select2.sendKeys("Kerala");
-	return this;
+	WebElement Kerala = driver.findElement(By.xpath("//select[@id='FormField_12_input']"));
+	Kerala.sendKeys("kerala");
+		return this;
 }
 public AddNewAddresses EnterPostCode(String pincode) {
 	driver.findElement(By.xpath("//input[@id=\"FormField_13_input\"]")).sendKeys(pincode);
