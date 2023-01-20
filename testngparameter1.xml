@@ -20,8 +20,8 @@
       <class name="com.NextBase.ui.tests.ExclusiveOffers522GWFullPackageTC011"/>
       <class name="com.NextBase.ui.tests.CompareProductTC003"/>
       <class name="com.NextBase.ui.tests.EasySetUpTC018"/>
-      
-      
+        <class name="com.NextBase.ui.tests.NextBaseUKHomePage"/>
+     <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

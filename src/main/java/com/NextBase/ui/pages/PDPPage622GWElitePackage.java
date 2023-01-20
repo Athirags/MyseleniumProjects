@@ -10,7 +10,7 @@ public class PDPPage622GWElitePackage extends projectSpecificMethod {
 	public PDPPage622GWElitePackage (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 	
-	public PDPPage622GWElitePackage verifyElitePackageisDisplayed() throws InterruptedException {
+	public PDPPage622GWElitePackage verify622ElitePackageisDisplayed() throws InterruptedException {
 		
 		boolean displayed = driver.findElement(By.xpath("//p[contains(@class,'createcs')]")).isDisplayed();
 		if (displayed) 
@@ -24,5 +24,9 @@ public class PDPPage622GWElitePackage extends projectSpecificMethod {
 		return new iframe(driver);
 		}
 	
-		
+	public NextBaseukHomepage clicknextpagehomepage() {
+		WebElement findElement = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
+		driver.executeScript("arguments[0].click();", findElement);
+		return new NextBaseukHomepage(driver);
+		}
 }

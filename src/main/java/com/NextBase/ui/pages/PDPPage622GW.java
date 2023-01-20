@@ -10,19 +10,26 @@ public class PDPPage622GW extends projectSpecificMethod {
 	public PDPPage622GW (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 	
-	public AddToCart click622GWBuybuttoninPDPpage() throws InterruptedException {
+public PDPPage622GW verifyPDPPage622GWisDisplayed() throws InterruptedException {
 		
-		WebElement ele1 = driver.findElement(By.xpath("(//a[@id='buyNow'])[2]"));
-		driver.executeScript("arguments[0].click();", ele1);
-		return new AddToCart(driver);
+		boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='All eyeson theroad']")).isDisplayed();
+		if (displayed) 
+			System.out.println("PDPPage622GWisDisplayed");
+		
+		return this;
 		}
-public Installationpage clickInstallation() throws InterruptedException {
-		
-		WebElement ele1 = driver.findElement(By.xpath("(//div[contains(text(),'Installation')])[1]"));
-		driver.executeScript("arguments[0].click();", ele1);
-		return new Installationpage(driver);
-		}	
 
 	
+public AddToCart click622GWBuybuttoninPDPpage() throws InterruptedException {
 	
+	WebElement ele1 = driver.findElement(By.xpath("//div[@class='prizeInstalment_desktop_container']//a[@id='buyNow']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new AddToCart(driver);
+	}
+
+public Installationpage clickInstallation() {
+	WebElement ele1 = driver.findElement(By.xpath("//div[@class='atltbns']//div[@class='altButton2 classcheck'][normalize-space()='Installation']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new Installationpage(driver);
+}
 }

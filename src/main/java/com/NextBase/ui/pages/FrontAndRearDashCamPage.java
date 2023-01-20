@@ -76,4 +76,42 @@ public AddToCart click122GWBuyButton() {
 	return new AddToCart(driver);
 	}
 
+public NextBaseukHomepage clickNextbaseHomepagebutton() {
+	WebElement findElement = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
+	driver.executeScript("arguments[0].click();", findElement);
+	return new NextBaseukHomepage(driver);
+}
+
+public FrontAndRearDashCamPage Click622GWGalleryButton() {
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-9ceab9b3-4b77-49ba-ae71-e810a43d83db']//img[1]"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return this;
+}
+
+public FrontAndRearDashCamPage VerifyC622GalleryImageIsDisplayed() throws InterruptedException {
+	Thread.sleep(2000);
+	 boolean displayed = driver.findElement(By.xpath("//div[@id='s-a6b6f90a-26c9-4cf8-accb-53719ba8c29e']//img[contains(@class,'shogun-lazyloaded')]")).isDisplayed();
+	if (displayed) 
+		System.out.println("622GalleryImageIsDisplayed");
+	
+	return this;
+	}
+
+
+
+public FrontAndRearDashCamPage Clickclosebutton() {
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-46e8f1eb-900d-4077-a3da-438825784e57']//i[@class='fa fa-times']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return this;
+}
+public PDPPage622GW Click622gwimage() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[@class='shogun-image-link']//img[@class='shogun-image ']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new PDPPage622GW(driver);
+}
+
+
+
+
+
 }

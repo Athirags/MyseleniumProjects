@@ -10,13 +10,13 @@ public class DashCam622gwSupportPage extends projectSpecificMethod {
 	public DashCam622gwSupportPage(RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 	
-	public NextBaseusHomepage verifyDashCam622gwSupportPageisDisplayed() throws InterruptedException {
+	public NextBaseukHomepage verifyDashCam622gwSupportPageisDisplayed() throws InterruptedException {
 		
 		boolean displayed = driver.findElement(By.xpath("//b[normalize-space()='622GW Dash Cam Support']")).isDisplayed();
 		if (displayed) 
 			System.out.println("622GWDashcamSupportpageisDisplayed ");
 		
-		return new NextBaseusHomepage(driver);
+		return new NextBaseukHomepage(driver);
 		}
 	
 	
