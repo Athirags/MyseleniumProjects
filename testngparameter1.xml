@@ -18,10 +18,13 @@
       <class name="com.NextBase.ui.tests.ExclusiveOffersAddtoBundleTC009"/>
       <class name="com.NextBase.ui.tests.AssistanceSupportTC016"/>
       <class name="com.NextBase.ui.tests.ExclusiveOffers522GWFullPackageTC011"/>
-      <class name="com.NextBase.ui.tests.CompareProductTC003"/>
+      <class name="com.NextBase.ui.tests.CompareProduct622GW"/>
       <class name="com.NextBase.ui.tests.EasySetUpTC018"/>
-        <class name="com.NextBase.ui.tests.NextBaseUKHomePage"/>
+       <class name="com.NextBase.ui.tests.NextBaseUKHomePage"/>
      <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage"/>
+     <class name="com.NextBase.ui.tests.ViewDetailsProduct622GW"/>
+     <class name="com.NextBase.ui.tests.AccessoriesImages"/>
+      <class name="com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

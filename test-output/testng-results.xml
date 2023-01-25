@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="0" ignored="0" total="13" passed="13">
+<testng-results skipped="0" failed="0" ignored="0" total="21" passed="21">
   <reporter-output>
   </reporter-output>
-  <suite name="NextbaseusTestCases" duration-ms="205137" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:06:37 IST">
+  <suite name="NextbaseusTestCases" duration-ms="346386" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:20:48 IST">
     <groups>
     </groups>
-    <test name="Test" duration-ms="205137" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:06:37 IST">
-      <class name="com.NextBase.ui.tests.FrontAndRearProductAddTC001">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@101df177]" name="StartBrowser" is-config="true" duration-ms="27649" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:03:40 IST">
+    <test name="Test" duration-ms="346386" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:20:48 IST">
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct122GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@799d4f69]" name="StartBrowser" is-config="true" duration-ms="16283" started-at="2023-01-25T09:18:42 IST" finished-at="2023-01-25T09:18:59 IST">
           <params>
             <param index="0">
               <value>
@@ -23,17 +23,43 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRearProductAddTC001()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@101df177]" name="runFrontAndRearProductAddTC001" duration-ms="40637" started-at="2023-01-20T16:03:40 IST" finished-at="2023-01-20T16:04:20 IST">
+        <test-method status="PASS" signature="runViewDetailsProduc122GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@799d4f69]" name="runViewDetailsProduc122GW" duration-ms="49087" started-at="2023-01-25T09:18:59 IST" finished-at="2023-01-25T09:19:48 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduc122GW -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@799d4f69]" name="EndBrowser" is-config="true" duration-ms="1503" started-at="2023-01-25T09:19:48 IST" finished-at="2023-01-25T09:19:49 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct122GW -->
+      <class name="com.NextBase.ui.tests.FrontAndRearProductAddTC001">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@46238e3f]" name="StartBrowser" is-config="true" duration-ms="25029" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:15:27 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runFrontAndRearProductAddTC001()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@46238e3f]" name="runFrontAndRearProductAddTC001" duration-ms="44333" started-at="2023-01-25T09:15:27 IST" finished-at="2023-01-25T09:16:11 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRearProductAddTC001 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@101df177]" name="EndBrowser" is-config="true" duration-ms="1541" started-at="2023-01-20T16:04:20 IST" finished-at="2023-01-20T16:04:22 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearProductAddTC001@46238e3f]" name="EndBrowser" is-config="true" duration-ms="8305" started-at="2023-01-25T09:16:11 IST" finished-at="2023-01-25T09:16:20 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRearProductAddTC001 -->
       <class name="com.NextBase.ui.tests.FrontAndRear122GWCheckout">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6e2c9341]" name="StartBrowser" is-config="true" duration-ms="23467" started-at="2023-01-20T16:05:18 IST" finished-at="2023-01-20T16:05:41 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6cc7b4de]" name="StartBrowser" is-config="true" duration-ms="17365" started-at="2023-01-25T09:17:02 IST" finished-at="2023-01-25T09:17:19 IST">
           <params>
             <param index="0">
               <value>
@@ -49,17 +75,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRear122GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6e2c9341]" name="runFrontAndRear122GWCheckout" duration-ms="48708" started-at="2023-01-20T16:05:41 IST" finished-at="2023-01-20T16:06:30 IST">
+        <test-method status="PASS" signature="runFrontAndRear122GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6cc7b4de]" name="runFrontAndRear122GWCheckout" duration-ms="40610" started-at="2023-01-25T09:17:19 IST" finished-at="2023-01-25T09:18:00 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRear122GWCheckout -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6e2c9341]" name="EndBrowser" is-config="true" duration-ms="233" started-at="2023-01-20T16:06:30 IST" finished-at="2023-01-20T16:06:30 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear122GWCheckout@6cc7b4de]" name="EndBrowser" is-config="true" duration-ms="6079" started-at="2023-01-25T09:18:00 IST" finished-at="2023-01-25T09:18:06 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRear122GWCheckout -->
-      <class name="com.NextBase.ui.tests.FrontAndRearAddBundleTC002">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32464a14]" name="StartBrowser" is-config="true" duration-ms="25090" started-at="2023-01-20T16:05:18 IST" finished-at="2023-01-20T16:05:43 IST">
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@45afc369]" name="StartBrowser" is-config="true" duration-ms="13751" started-at="2023-01-25T09:18:17 IST" finished-at="2023-01-25T09:18:30 IST">
           <params>
             <param index="0">
               <value>
@@ -75,17 +101,43 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRearAddBundleTC002()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32464a14]" name="runFrontAndRearAddBundleTC002" duration-ms="54029" started-at="2023-01-20T16:05:43 IST" finished-at="2023-01-20T16:06:37 IST">
+        <test-method status="PASS" signature="runViewDetailsProduct222GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@45afc369]" name="runViewDetailsProduct222GW" duration-ms="57368" started-at="2023-01-25T09:18:30 IST" finished-at="2023-01-25T09:19:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduct222GW -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@45afc369]" name="EndBrowser" is-config="true" duration-ms="17476" started-at="2023-01-25T09:19:28 IST" finished-at="2023-01-25T09:19:45 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
+      <class name="com.NextBase.ui.tests.FrontAndRearAddBundleTC002">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32cf48b7]" name="StartBrowser" is-config="true" duration-ms="20341" started-at="2023-01-25T09:17:35 IST" finished-at="2023-01-25T09:17:56 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runFrontAndRearAddBundleTC002()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32cf48b7]" name="runFrontAndRearAddBundleTC002" duration-ms="47425" started-at="2023-01-25T09:17:56 IST" finished-at="2023-01-25T09:18:43 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRearAddBundleTC002 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32464a14]" name="EndBrowser" is-config="true" duration-ms="150" started-at="2023-01-20T16:06:37 IST" finished-at="2023-01-20T16:06:37 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRearAddBundleTC002@32cf48b7]" name="EndBrowser" is-config="true" duration-ms="2235" started-at="2023-01-25T09:18:43 IST" finished-at="2023-01-25T09:18:45 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRearAddBundleTC002 -->
       <class name="com.NextBase.ui.tests.SpecificationPageTC005">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@b9afc07]" name="StartBrowser" is-config="true" duration-ms="26603" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:03:39 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@3d0f8e03]" name="StartBrowser" is-config="true" duration-ms="30225" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:15:32 IST">
           <params>
             <param index="0">
               <value>
@@ -101,21 +153,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRearSpecificationTC005()[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@b9afc07]" name="runFrontAndRearSpecificationTC005" duration-ms="97465" started-at="2023-01-20T16:03:39 IST" finished-at="2023-01-20T16:05:16 IST">
+        <test-method status="PASS" signature="runFrontAndRearSpecificationTC005()[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@3d0f8e03]" name="runFrontAndRearSpecificationTC005" duration-ms="89151" started-at="2023-01-25T09:15:32 IST" finished-at="2023-01-25T09:17:01 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRearSpecificationTC005 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@b9afc07]" name="EndBrowser" is-config="true" duration-ms="1758" started-at="2023-01-20T16:05:16 IST" finished-at="2023-01-20T16:05:18 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.SpecificationPageTC005@3d0f8e03]" name="EndBrowser" is-config="true" duration-ms="455" started-at="2023-01-25T09:17:01 IST" finished-at="2023-01-25T09:17:02 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.SpecificationPageTC005 -->
-      <class name="com.NextBase.ui.tests.LoginAndAddAddressLogout">
-        <test-method status="PASS" signature="setData()[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@2f490758]" name="setData" is-config="true" duration-ms="5" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:03:12 IST">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setData -->
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@2f490758]" name="StartBrowser" is-config="true" duration-ms="25751" started-at="2023-01-20T16:03:13 IST" finished-at="2023-01-20T16:03:39 IST">
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct622GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@32464a14]" name="StartBrowser" is-config="true" duration-ms="18775" started-at="2023-01-25T09:15:50 IST" finished-at="2023-01-25T09:16:09 IST">
           <params>
             <param index="0">
               <value>
@@ -131,7 +179,141 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="tc001(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@2f490758]" name="tc001" duration-ms="44647" started-at="2023-01-20T16:03:39 IST" data-provider="getData" finished-at="2023-01-20T16:04:23 IST">
+        <test-method status="PASS" signature="runViewDetailsProduct622GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@32464a14]" name="runViewDetailsProduct622GW" duration-ms="48462" started-at="2023-01-25T09:16:09 IST" finished-at="2023-01-25T09:16:57 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduct622GW -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@32464a14]" name="EndBrowser" is-config="true" duration-ms="794" started-at="2023-01-25T09:16:57 IST" finished-at="2023-01-25T09:16:58 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct622GW -->
+      <class name="com.NextBase.ui.tests.CompareProduct522GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.CompareProduct522GW@12028586]" name="StartBrowser" is-config="true" duration-ms="17089" started-at="2023-01-25T09:19:33 IST" finished-at="2023-01-25T09:19:50 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runCompareProduct()[pri:0, instance:com.NextBase.ui.tests.CompareProduct522GW@12028586]" name="runCompareProduct" duration-ms="49198" started-at="2023-01-25T09:19:50 IST" finished-at="2023-01-25T09:20:39 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runCompareProduct -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.CompareProduct522GW@12028586]" name="EndBrowser" is-config="true" duration-ms="708" started-at="2023-01-25T09:20:39 IST" finished-at="2023-01-25T09:20:40 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.CompareProduct522GW -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct522GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct522GW@5cdd8682]" name="StartBrowser" is-config="true" duration-ms="23213" started-at="2023-01-25T09:18:06 IST" finished-at="2023-01-25T09:18:29 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runViewDetailsProduct522GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct522GW@5cdd8682]" name="runViewDetailsProduct522GW" duration-ms="61088" started-at="2023-01-25T09:18:29 IST" finished-at="2023-01-25T09:19:30 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduct522GW -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct522GW@5cdd8682]" name="EndBrowser" is-config="true" duration-ms="2688" started-at="2023-01-25T09:19:30 IST" finished-at="2023-01-25T09:19:33 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct522GW -->
+      <class name="com.NextBase.ui.tests.RenewedDashCamCheckout">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.RenewedDashCamCheckout@679b62af]" name="StartBrowser" is-config="true" duration-ms="25205" started-at="2023-01-25T09:17:36 IST" finished-at="2023-01-25T09:18:01 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runRenewedDashCamCheckout()[pri:0, instance:com.NextBase.ui.tests.RenewedDashCamCheckout@679b62af]" name="runRenewedDashCamCheckout" duration-ms="33182" started-at="2023-01-25T09:18:01 IST" finished-at="2023-01-25T09:18:34 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runRenewedDashCamCheckout -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.RenewedDashCamCheckout@679b62af]" name="EndBrowser" is-config="true" duration-ms="8378" started-at="2023-01-25T09:18:34 IST" finished-at="2023-01-25T09:18:42 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.RenewedDashCamCheckout -->
+      <class name="com.NextBase.ui.tests.InstallationPageTC006">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@77a57272]" name="StartBrowser" is-config="true" duration-ms="31708" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:15:34 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runInstallationPageTC006()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@77a57272]" name="runInstallationPageTC006" duration-ms="45563" started-at="2023-01-25T09:15:34 IST" finished-at="2023-01-25T09:16:19 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runInstallationPageTC006 -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@77a57272]" name="EndBrowser" is-config="true" duration-ms="3520" started-at="2023-01-25T09:16:19 IST" finished-at="2023-01-25T09:16:23 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
+      <class name="com.NextBase.ui.tests.LoginAndAddAddressLogout">
+        <test-method status="PASS" signature="setData()[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@7181ae3f]" name="setData" is-config="true" duration-ms="8" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:15:02 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setData -->
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@7181ae3f]" name="StartBrowser" is-config="true" duration-ms="28024" started-at="2023-01-25T09:15:04 IST" finished-at="2023-01-25T09:15:32 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="tc001(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@7181ae3f]" name="tc001" duration-ms="45801" started-at="2023-01-25T09:15:32 IST" data-provider="getData" finished-at="2023-01-25T09:16:17 IST">
           <params>
             <param index="0">
               <value>
@@ -187,13 +369,13 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tc001 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@2f490758]" name="EndBrowser" is-config="true" duration-ms="6676" started-at="2023-01-20T16:04:23 IST" finished-at="2023-01-20T16:04:30 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.LoginAndAddAddressLogout@7181ae3f]" name="EndBrowser" is-config="true" duration-ms="2674" started-at="2023-01-25T09:16:17 IST" finished-at="2023-01-25T09:16:20 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.LoginAndAddAddressLogout -->
-      <class name="com.NextBase.ui.tests.InstallationPageTC006">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@1188e820]" name="StartBrowser" is-config="true" duration-ms="24489" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:03:36 IST">
+      <class name="com.NextBase.ui.tests.ExclusiveOffersImages">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ExclusiveOffersImages@290dbf45]" name="StartBrowser" is-config="true" duration-ms="18579" started-at="2023-01-25T09:19:32 IST" finished-at="2023-01-25T09:19:51 IST">
           <params>
             <param index="0">
               <value>
@@ -209,17 +391,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runInstallationPageTC006()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@1188e820]" name="runInstallationPageTC006" duration-ms="40314" started-at="2023-01-20T16:03:36 IST" finished-at="2023-01-20T16:04:17 IST">
+        <test-method status="PASS" signature="runExclusiveOffersImages()[pri:0, instance:com.NextBase.ui.tests.ExclusiveOffersImages@290dbf45]" name="runExclusiveOffersImages" duration-ms="56928" started-at="2023-01-25T09:19:51 IST" finished-at="2023-01-25T09:20:48 IST">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runInstallationPageTC006 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@1188e820]" name="EndBrowser" is-config="true" duration-ms="3594" started-at="2023-01-20T16:04:17 IST" finished-at="2023-01-20T16:04:20 IST">
+        </test-method> <!-- runExclusiveOffersImages -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ExclusiveOffersImages@290dbf45]" name="EndBrowser" is-config="true" duration-ms="253" started-at="2023-01-25T09:20:48 IST" finished-at="2023-01-25T09:20:48 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
-      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
-      <class name="com.NextBase.ui.tests.FrontAndRear422GWCheckout">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@46238e3f]" name="StartBrowser" is-config="true" duration-ms="22688" started-at="2023-01-20T16:05:18 IST" finished-at="2023-01-20T16:05:40 IST">
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffersImages -->
+      <class name="com.NextBase.ui.tests.FrontAndReaDashCamImages">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@49c43f4e]" name="StartBrowser" is-config="true" duration-ms="16066" started-at="2023-01-25T09:18:45 IST" finished-at="2023-01-25T09:19:01 IST">
           <params>
             <param index="0">
               <value>
@@ -235,17 +417,43 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRear422GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@46238e3f]" name="runFrontAndRear422GWCheckout" duration-ms="44627" started-at="2023-01-20T16:05:40 IST" finished-at="2023-01-20T16:06:25 IST">
+        <test-method status="PASS" signature="runFrontAndReaDashCamImages()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@49c43f4e]" name="runFrontAndReaDashCamImages" duration-ms="103006" started-at="2023-01-25T09:19:01 IST" finished-at="2023-01-25T09:20:44 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runFrontAndReaDashCamImages -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@49c43f4e]" name="EndBrowser" is-config="true" duration-ms="309" started-at="2023-01-25T09:20:44 IST" finished-at="2023-01-25T09:20:45 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashCamImages -->
+      <class name="com.NextBase.ui.tests.FrontAndRear422GWCheckout">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@517cd4b]" name="StartBrowser" is-config="true" duration-ms="21072" started-at="2023-01-25T09:16:58 IST" finished-at="2023-01-25T09:17:19 IST">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://nextbase.co.uk/dash-cams]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method status="PASS" signature="runFrontAndRear422GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@517cd4b]" name="runFrontAndRear422GWCheckout" duration-ms="44931" started-at="2023-01-25T09:17:19 IST" finished-at="2023-01-25T09:18:04 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRear422GWCheckout -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@46238e3f]" name="EndBrowser" is-config="true" duration-ms="658" started-at="2023-01-20T16:06:25 IST" finished-at="2023-01-20T16:06:26 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear422GWCheckout@517cd4b]" name="EndBrowser" is-config="true" duration-ms="2186" started-at="2023-01-25T09:18:04 IST" finished-at="2023-01-25T09:18:06 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRear422GWCheckout -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct@40f08448]" name="StartBrowser" is-config="true" duration-ms="18336" started-at="2023-01-20T16:04:00 IST" finished-at="2023-01-20T16:04:18 IST">
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct322GW">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@d6da883]" name="StartBrowser" is-config="true" duration-ms="15322" started-at="2023-01-25T09:18:06 IST" finished-at="2023-01-25T09:18:22 IST">
           <params>
             <param index="0">
               <value>
@@ -261,17 +469,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRearViewDetailsTC004()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct@40f08448]" name="runFrontAndRearViewDetailsTC004" duration-ms="58636" started-at="2023-01-20T16:04:18 IST" finished-at="2023-01-20T16:05:17 IST">
+        <test-method status="PASS" signature="runViewDetailsProduct322GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@d6da883]" name="runViewDetailsProduct322GW" duration-ms="70205" started-at="2023-01-25T09:18:22 IST" finished-at="2023-01-25T09:19:32 IST">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runFrontAndRearViewDetailsTC004 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct@40f08448]" name="EndBrowser" is-config="true" duration-ms="943" started-at="2023-01-20T16:05:17 IST" finished-at="2023-01-20T16:05:18 IST">
+        </test-method> <!-- runViewDetailsProduct322GW -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@d6da883]" name="EndBrowser" is-config="true" duration-ms="738" started-at="2023-01-25T09:19:32 IST" finished-at="2023-01-25T09:19:32 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct322GW -->
       <class name="com.NextBase.ui.tests.RegisterTC008">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@166fa74d]" name="StartBrowser" is-config="true" duration-ms="28278" started-at="2023-01-20T16:03:12 IST" finished-at="2023-01-20T16:03:40 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@6e2c9341]" name="StartBrowser" is-config="true" duration-ms="30061" started-at="2023-01-25T09:15:02 IST" finished-at="2023-01-25T09:15:32 IST">
           <params>
             <param index="0">
               <value>
@@ -287,17 +495,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runRegisterTC008()[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@166fa74d]" name="runRegisterTC008" duration-ms="18428" started-at="2023-01-20T16:03:40 IST" finished-at="2023-01-20T16:03:59 IST">
+        <test-method status="PASS" signature="runRegisterTC008()[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@6e2c9341]" name="runRegisterTC008" duration-ms="16035" started-at="2023-01-25T09:15:32 IST" finished-at="2023-01-25T09:15:48 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runRegisterTC008 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@166fa74d]" name="EndBrowser" is-config="true" duration-ms="1053" started-at="2023-01-20T16:03:59 IST" finished-at="2023-01-20T16:04:00 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.RegisterTC008@6e2c9341]" name="EndBrowser" is-config="true" duration-ms="1962" started-at="2023-01-25T09:15:48 IST" finished-at="2023-01-25T09:15:50 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.RegisterTC008 -->
       <class name="com.NextBase.ui.tests.UpgradeProductTC007">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@7181ae3f]" name="StartBrowser" is-config="true" duration-ms="24858" started-at="2023-01-20T16:05:17 IST" finished-at="2023-01-20T16:05:42 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@76a4d6c]" name="StartBrowser" is-config="true" duration-ms="19451" started-at="2023-01-25T09:16:58 IST" finished-at="2023-01-25T09:17:17 IST">
           <params>
             <param index="0">
               <value>
@@ -313,17 +521,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runUpgradeProductTC007()[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@7181ae3f]" name="runUpgradeProductTC007" duration-ms="53235" started-at="2023-01-20T16:05:42 IST" finished-at="2023-01-20T16:06:35 IST">
+        <test-method status="PASS" signature="runUpgradeProductTC007()[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@76a4d6c]" name="runUpgradeProductTC007" duration-ms="54482" started-at="2023-01-25T09:17:17 IST" finished-at="2023-01-25T09:18:12 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runUpgradeProductTC007 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@7181ae3f]" name="EndBrowser" is-config="true" duration-ms="158" started-at="2023-01-20T16:06:35 IST" finished-at="2023-01-20T16:06:36 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.UpgradeProductTC007@76a4d6c]" name="EndBrowser" is-config="true" duration-ms="4778" started-at="2023-01-25T09:18:12 IST" finished-at="2023-01-25T09:18:17 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.UpgradeProductTC007 -->
       <class name="com.NextBase.ui.tests.FrontAndRear222GWCheckout">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@77a57272]" name="StartBrowser" is-config="true" duration-ms="25991" started-at="2023-01-20T16:04:30 IST" finished-at="2023-01-20T16:04:56 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@1ee807c6]" name="StartBrowser" is-config="true" duration-ms="16024" started-at="2023-01-25T09:16:23 IST" finished-at="2023-01-25T09:16:39 IST">
           <params>
             <param index="0">
               <value>
@@ -339,17 +547,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRear222GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@77a57272]" name="runFrontAndRear222GWCheckout" duration-ms="80832" started-at="2023-01-20T16:04:56 IST" finished-at="2023-01-20T16:06:17 IST">
+        <test-method status="PASS" signature="runFrontAndRear222GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@1ee807c6]" name="runFrontAndRear222GWCheckout" duration-ms="45524" started-at="2023-01-25T09:16:39 IST" finished-at="2023-01-25T09:17:24 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRear222GWCheckout -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@77a57272]" name="EndBrowser" is-config="true" duration-ms="336" started-at="2023-01-20T16:06:17 IST" finished-at="2023-01-20T16:06:17 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear222GWCheckout@1ee807c6]" name="EndBrowser" is-config="true" duration-ms="10925" started-at="2023-01-25T09:17:24 IST" finished-at="2023-01-25T09:17:35 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRear222GWCheckout -->
       <class name="com.NextBase.ui.tests.FrontAndRear322GWCheckout">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@276438c9]" name="StartBrowser" is-config="true" duration-ms="14793" started-at="2023-01-20T16:04:20 IST" finished-at="2023-01-20T16:04:35 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@4e4aea35]" name="StartBrowser" is-config="true" duration-ms="16104" started-at="2023-01-25T09:16:20 IST" finished-at="2023-01-25T09:16:36 IST">
           <params>
             <param index="0">
               <value>
@@ -365,17 +573,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runFrontAndRear322GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@276438c9]" name="runFrontAndRear322GWCheckout" duration-ms="41942" started-at="2023-01-20T16:04:35 IST" finished-at="2023-01-20T16:05:17 IST">
+        <test-method status="PASS" signature="runFrontAndRear322GWCheckout()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@4e4aea35]" name="runFrontAndRear322GWCheckout" duration-ms="59559" started-at="2023-01-25T09:16:36 IST" finished-at="2023-01-25T09:17:35 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runFrontAndRear322GWCheckout -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@276438c9]" name="EndBrowser" is-config="true" duration-ms="573" started-at="2023-01-20T16:05:17 IST" finished-at="2023-01-20T16:05:18 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear322GWCheckout@4e4aea35]" name="EndBrowser" is-config="true" duration-ms="464" started-at="2023-01-25T09:17:35 IST" finished-at="2023-01-25T09:17:36 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FrontAndRear322GWCheckout -->
       <class name="com.NextBase.ui.tests.SerchTC014">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.SerchTC014@33b37288]" name="StartBrowser" is-config="true" duration-ms="27058" started-at="2023-01-20T16:04:22 IST" finished-at="2023-01-20T16:04:49 IST">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.SerchTC014@1efee8e7]" name="StartBrowser" is-config="true" duration-ms="16732" started-at="2023-01-25T09:16:20 IST" finished-at="2023-01-25T09:16:37 IST">
           <params>
             <param index="0">
               <value>
@@ -391,11 +599,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runSerchTC0TC014()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@33b37288]" name="runSerchTC0TC014" duration-ms="10411" started-at="2023-01-20T16:04:49 IST" finished-at="2023-01-20T16:04:59 IST">
+        <test-method status="PASS" signature="runSerchTC0TC014()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@1efee8e7]" name="runSerchTC0TC014" duration-ms="9414" started-at="2023-01-25T09:16:37 IST" finished-at="2023-01-25T09:16:46 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runSerchTC0TC014 -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@33b37288]" name="EndBrowser" is-config="true" duration-ms="18108" started-at="2023-01-20T16:04:59 IST" finished-at="2023-01-20T16:05:17 IST">
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@1efee8e7]" name="EndBrowser" is-config="true" duration-ms="11571" started-at="2023-01-25T09:16:46 IST" finished-at="2023-01-25T09:16:58 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->

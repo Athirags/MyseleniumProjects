@@ -25,5 +25,25 @@ public class RearWindowCampdp extends projectSpecificMethod {
 		return new CartPage(driver);
 		}
 	
+	public AccessoriesCollectionPage clickAccessories() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Accessories'][normalize-space()='Accessories']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new AccessoriesCollectionPage(driver);
+		}
+	public RearWindowCampdp clickrearwindowcameraimages() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//div[@class='row adtn-image']//div[2]//span[1]//img[1]"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
+	public RearWindowCampdp Verifyrearwindowcameraimagesisdisplayed() throws InterruptedException {
+		Thread.sleep(2000);
+		 boolean displayed = driver.findElement(By.xpath("(//img[contains(@class,'shogun-image')])[1]")).isDisplayed();
+		if (displayed) 
+			System.out.println("RearWindowCamnewImagesisdisplayed");
+		
+		return this;
+		}
 	
 }

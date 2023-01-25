@@ -7,15 +7,19 @@ import org.openqa.selenium.remote.RemoteWebDriver;
 import com.NextBase.ui.base.projectSpecificMethod;
 
 public class PDPPage622GW extends projectSpecificMethod {
+	
+
+	
+
 	public PDPPage622GW (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 	
 public PDPPage622GW verifyPDPPage622GWisDisplayed() throws InterruptedException {
 		
 		boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='All eyeson theroad']")).isDisplayed();
-		if (displayed) 
+		if (displayed) {
 			System.out.println("PDPPage622GWisDisplayed");
-		
+		}
 		return this;
 		}
 
@@ -32,4 +36,6 @@ public Installationpage clickInstallation() {
 	driver.executeScript("arguments[0].click();", ele1);
 	return new Installationpage(driver);
 }
+
+
 }

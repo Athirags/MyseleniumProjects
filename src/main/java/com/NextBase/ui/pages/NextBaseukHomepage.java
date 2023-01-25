@@ -84,15 +84,10 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		return new AssistanceProductSupport(driver);
 }	
 	
-	
-	
 	public BussinessAndFleetDashCamPage ClickFooterFleet() {
 		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Fleet']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new BussinessAndFleetDashCamPage(driver);
-	
-	
-	
 	}
 	public AboutUs ClickFooterAboutus() {
 		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='About Us']"));
@@ -145,6 +140,8 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", ele1);
 		return this;
 	}
+	
+	
 	
 	}
 	

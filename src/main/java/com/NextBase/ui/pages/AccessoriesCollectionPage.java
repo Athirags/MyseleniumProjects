@@ -10,32 +10,48 @@ public class AccessoriesCollectionPage extends projectSpecificMethod {
 	public AccessoriesCollectionPage (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 public RearWindowCampdp ClickRearWindowCamViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-c60ae770-6b82-4618-82c5-c858996d18d4']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-a990bb04-8bbe-4715-9e77-bdf83f44f82e']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new RearWindowCampdp(driver);
+	}
+public RearWindowCampdp ClickRearWindowCamImage() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-a990bb04-8bbe-4715-9e77-bdf83f44f82e']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearWindowCampdp(driver);
 	}
 public RearViewCameraPDP ClickRearViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-f28e03cc-bd46-43ab-867e-c7dd8d8aa474']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-815599fd-2ae3-4ee3-8149-3aee8ed6d539']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearViewCameraPDP(driver);
 	}
+public RearViewCameraPDP ClickRearViewCameraImage() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/modules/rear-view-camera/']//img[contains(@class,'shogun-image')]"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new RearViewCameraPDP(driver);
+	}
+
 public CabinviewCamPDP ClickCabinViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-70837a2f-20d1-45cc-9a44-20075f511551']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-252a56be-d332-45c7-b335-647bb6f2bcbf']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new CabinviewCamPDP(driver);
+	}
+public CabinviewCamPDP ClickCabinviewCameraImage() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/modules/cabin-view-camera/']//img[contains(@class,'shogun-image')]"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CabinviewCamPDP(driver);
 	}
 public CartPage ClickCabinViewCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-6b7109e8-611f-4350-a1a6-9f05a53fd265-atc-btn-wrapper']//a[@id='s-6b7109e8-611f-4350-a1a6-9f05a53fd265']"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-4f565999-7da0-45ab-b427-dfbfa461d0c3-atc-btn-wrapper']//a[@id='s-4f565999-7da0-45ab-b427-dfbfa461d0c3']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}
 public CartPage ClickRearWindowCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-81773d70-4528-497b-88b6-c7aa90ee154a-atc-btn-wrapper']//a[@id='s-81773d70-4528-497b-88b6-c7aa90ee154a']"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-ea9e1ded-9c08-4331-9aa8-d5af5be0002b-atc-btn-wrapper']//a[@id='s-ea9e1ded-9c08-4331-9aa8-d5af5be0002b']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}
 public CartPage ClickRearViewCamAddToCart() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-bfca0ba0-e15b-46d3-a611-80bf6ab27d71-atc-btn-wrapper']//a[@id='s-bfca0ba0-e15b-46d3-a611-80bf6ab27d71']"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-631bfa34-40e8-4f97-ab70-4e276389903f-atc-btn-wrapper']//a[@id='s-631bfa34-40e8-4f97-ab70-4e276389903f']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CartPage(driver);
 	}
@@ -85,10 +101,13 @@ public CompareProductPage ClickonFooterCompareProducts() {
 	return new CompareProductPage(driver);
 	}
 
+public MicroSDcard64GBPDP Click64GBMicroSDCardImages() {
+	WebElement ele1 = driver.findElement(By.xpath("//img[@title='64GB U3 Industrial Grade microSD Card']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new MicroSDcard64GBPDP(driver);
 
 
-
-
+}
 
 
 

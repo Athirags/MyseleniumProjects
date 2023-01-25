@@ -23,7 +23,16 @@ public PDPPage422GW verify422GWPDPpageidDisplayed() throws InterruptedException 
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AddToCart(driver);
 		}
-
-	
+	public FrontAndRearDashCamPage clickfrontandrearbutton() throws InterruptedException {
+		
+		WebElement ele1 = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Front & Rear Dash Cams']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new FrontAndRearDashCamPage(driver);
+		}
+	public ExclusiveOffersPage clickexclusiveOffersPage() {
+		WebElement findElement = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Exclusive Offers']"));
+		driver.executeScript("arguments[0].click();", findElement);
+		return new ExclusiveOffersPage(driver);
+		}
 	
 }

@@ -5,13 +5,20 @@
   <parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
   <test thread-count="2" verbose="5" name="Test(failed)(failed)" parallel="classes">
     <classes>
-      <class name="com.NextBase.ui.tests.FrontAndRear422GWCheckout">
+      <class name="com.NextBase.ui.tests.AccessoriesAddToCartTC015">
         <methods>
-          <include name="runFrontAndRear422GWCheckout"/>
           <include name="EndBrowser"/>
+          <include name="runAccessoriesAddToCartTC015"/>
           <include name="StartBrowser"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear422GWCheckout -->
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAddToCartTC015 -->
+      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAccessoriesAndViewDetailsTC014"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014 -->
     </classes>
   </test> <!-- Test(failed)(failed) -->
 </suite> <!-- Failed suite [Failed suite [NextbaseusTestCases]] -->

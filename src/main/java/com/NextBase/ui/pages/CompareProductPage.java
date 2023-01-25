@@ -17,7 +17,55 @@ public class CompareProductPage extends projectSpecificMethod {
 		}
 		return this;
 		}
+	public CompareProductPage Verify522GwCompareproductpageisdisplayed() throws InterruptedException {
+		Thread.sleep(2000);
+		 boolean displayed = driver.findElement(By.xpath("//h3[@class='card-title bg-grad-cmp classyunicodedone']//a[contains(text(),'522GW')]")).isDisplayed();
+		if (displayed) {
+			System.out.println("selected 522GW Dashcam is displayed in the compare page");
+		}
+		return this;
+		}
+	public CompareProductPage click422GwCompareButton() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//a[@class='422gw-dash-cam comparisonlist.id dashactive']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
+	public CompareProductPage Verify422GwCompareisdisplayed() throws InterruptedException {
+		Thread.sleep(2000);
+		 boolean displayed = driver.findElement(By.xpath("//h3[@class='card-title bg-grad-cmp classyunicodedone']//a[contains(text(),'422GW')]")).isDisplayed();
+		if (displayed) {
+			System.out.println("Selected 422GW Dashcam is displayed in the compare page");
+		}
+		return this;
+		}
 	
+	public CompareProductPage click222GwCompareButton() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//a[@class='222-dash-cam comparisonlist.id dashactive']//img[@class='compare-dashcam ls-is-cached lazyloaded']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
+	public CompareProductPage Verify222GwCompareisdisplayed() throws InterruptedException {
+		Thread.sleep(2000);
+		 boolean displayed = driver.findElement(By.xpath("//h3[@class='card-title bg-grad-cmp classyunicodedone']//a[contains(text(),'222')]")).isDisplayed();
+		if (displayed) {
+			System.out.println("Selected 222GW Dashcam is displayed in the compare page");
+		}
+		return this;
+		}
+	public CompareProductPage click222GwButtonclosebutton() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("(//a[@class=\"compareTable-removeProduct dash-close-btn\"])[3]"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
+	public CompareProductPage click122GwComparebutton() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//a[@class='122-dash-cam comparisonlist.id dashactive']//img[@class='compare-dashcam ls-is-cached lazyloaded']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
 	public CompareProductPage click522GwCompareButton() throws InterruptedException {
 		Thread.sleep(2000);
 		WebElement ele1 = driver.findElement(By.xpath("//div[normalize-space()='522GW']"));
@@ -78,7 +126,12 @@ public ExclusiveOffersPage clickFooterExclusiveOffers() throws InterruptedExcept
 		driver.executeScript("arguments[0].click();", ele1);
 		return new ExclusiveOffersPage(driver);
 		}
+public FrontAndRearDashCamPage clickFrontAndRearDashcam() throws InterruptedException {
 	
+	WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams'][normalize-space()='Front & Rear Dash Cams']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new FrontAndRearDashCamPage(driver);
+	}
 	
 	
 }

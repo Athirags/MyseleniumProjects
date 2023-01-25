@@ -23,5 +23,10 @@ public class PDPPage522GWFullPackage extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", findElement);
 		return new iframe(driver);
 		}
+	public ExclusiveOffersPage clickexclusiveOffersPage() {
+		WebElement findElement = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Exclusive Offers']"));
+		driver.executeScript("arguments[0].click();", findElement);
+		return new ExclusiveOffersPage(driver);
+		}
 		
 }

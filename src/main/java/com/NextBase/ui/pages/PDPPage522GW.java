@@ -24,6 +24,17 @@ public SpecificationPage clickSpecificationof522GW() throws InterruptedException
 		driver.executeScript("arguments[0].click();", ele1);
 		return new SpecificationPage(driver);
 		}
+public AddToCart click522GWbuybutton() throws InterruptedException {
 	
+	WebElement ele1 = driver.findElement(By.xpath("//div[@class='prizeInstalment_desktop_container']//a[@id='buyNow']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new AddToCart(driver);
+	}	
 		
+public FrontAndRearDashCamPage clickfrontandrearbutton() throws InterruptedException {
+	
+	WebElement ele1 = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Front & Rear Dash Cams']"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new FrontAndRearDashCamPage(driver);
+	}
 }

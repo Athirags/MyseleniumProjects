@@ -30,5 +30,10 @@ public NextBaseukHomepage clicknextbaseHomePage() throws InterruptedException {
 	driver.executeScript("arguments[0].click();", ele1);
 	return new NextBaseukHomepage(driver);
 	}	
-		
+public CartPage click522DashcamRenewed() throws InterruptedException {
+	
+	WebElement ele1 = driver.findElement(By.xpath("//div[@class='zn-product-cart-button zen_add_to_bag ']//a"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new CartPage(driver);
+	}		
 }

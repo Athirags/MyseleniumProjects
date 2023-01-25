@@ -15,7 +15,7 @@ public class NextBaseUKHomePage extends projectSpecificMethod {
 		.ClickStartshopping().verifyExclusiveOffersPageisDisplayed().ClicknextBaseHomePage()
 		.ClickseeRenewdDashCam().verifyRenewedDashCampageisDisplayed().clicknextbaseHomePage()
 		.Clickshopnow().verify622ElitePackageisDisplayed().clicknextpagehomepage().Click222DashcamBuynow()
-		.PDPPage222GWPageisDisplayed().clicknextbaseukHomepage().Click622siennaDashcamBuynow()
+		.verifyPDPPage222GWPageisDisplayed().clicknextbaseukHomepage().Click622siennaDashcamBuynow()
 		.verifyPDPPage622GWSiennaisDisplayed().clicknextbasehomepagebutton()
 		.ClickLearnMore().verifyDashCaminsurancePageisDisplayed().clicknextbasehomepagebutton()
 		.ClickShareYourVideos().VerifyVideoUploadPageisdisplayed().clicknextpagehomepage().ClickStartArrowButton();

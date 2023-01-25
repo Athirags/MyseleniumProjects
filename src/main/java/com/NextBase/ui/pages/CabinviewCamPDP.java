@@ -24,6 +24,11 @@ public class CabinviewCamPDP extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", ele1);
 		return new CartPage(driver);
 		}
-	
+	public AccessoriesCollectionPage clickAccessories() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Accessories'][normalize-space()='Accessories']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new AccessoriesCollectionPage(driver);
+		}
 	
 }

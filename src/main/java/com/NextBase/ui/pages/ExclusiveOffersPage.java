@@ -62,6 +62,41 @@ public class ExclusiveOffersPage extends projectSpecificMethod {
 		
 		}		
 		
+		public PDPPage622GWElitePackage Click622GWElitePackageImage() {
+			WebElement ele1 = driver.findElement(By.xpath("//a[@class='shogun-image-link exclusiveoffer_image_badge']//img[@class='shogun-image ']"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage622GWElitePackage(driver);
+			}		
+		
+		public PDPPage522GWFullPackage Click522GWdashcamfullpackageImage() {
+			WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-047df3cb-dc91-48fa-ba27-b135dcf1b043']//img[contains(@class,'shogun-lazyloaded')]"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage522GWFullPackage(driver);
+			}	
+	
+		public PDPPage422GWFullPackage Click422GWFullPackageImage() {
+			WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-cc89d42f-aa87-4f81-bd6e-764db08b960c']//img[1]"));
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage422GWFullPackage(driver);
+			}	
+		
+		public PDPPage322GWFullPackage2 Click322GWFullPackageImage() {
+			WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-e022e886-4d47-48cf-a302-163048ff9520\"]/a/img"));
+			
+			driver.executeScript("arguments[0].click();", ele1);
+			return new PDPPage322GWFullPackage2(driver);
+			}
+		
+		
+					
+		
+		
+		
+		
+		
+		
+		
+		
 		
 		
 		

@@ -1,17 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite guice-stage="DEVELOPMENT" verbose="5" name="Failed suite [NextbaseusTestCases]">
+<suite thread-count="2" guice-stage="DEVELOPMENT" verbose="5" name="Failed suite [NextbaseusTestCases]" parallel="classes">
   <parameter name="browserName" value="Chrome"/>
   <parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
-  <test thread-count="5" verbose="5" name="Test(failed)">
+  <test thread-count="2" verbose="5" name="Test(failed)" parallel="classes">
     <classes>
-      <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage">
+      <class name="com.NextBase.ui.tests.ExclusiveOffers422gwFullpackageTC012">
         <methods>
-          <include name="runFrontAndRear622gwGalleryAndImage"/>
+          <include name="runExclusiveOffers422gwFullpackageTC012"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage -->
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers422gwFullpackageTC012 -->
+      <class name="com.NextBase.ui.tests.FooterCompany">
+        <methods>
+          <include name="runFooterCompany"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterCompany -->
+      <class name="com.NextBase.ui.tests.FooterAssistance">
+        <methods>
+          <include name="runFooterAssistance"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterAssistance -->
+      <class name="com.NextBase.ui.tests.FooterLearnAndShop">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFooterLearnAndShop"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterLearnAndShop -->
+      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAccessoriesAndViewDetailsTC014"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014 -->
+      <class name="com.NextBase.ui.tests.AccessoriesAddToCartTC015">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="runAccessoriesAddToCartTC015"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAddToCartTC015 -->
+      <class name="com.NextBase.ui.tests.ExclusiveOffers322gwFullpackageTC013">
+        <methods>
+          <include name="runExclusiveOffers322gwFullpackageTC013"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ExclusiveOffers322gwFullpackageTC013 -->
+      <class name="com.NextBase.ui.tests.FooterBussiness">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFooterBussiness"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterBussiness -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NextbaseusTestCases] -->

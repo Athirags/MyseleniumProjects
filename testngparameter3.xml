@@ -6,9 +6,8 @@
   <test thread-count="2" name="Test" >
     <classes>
          
-        <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage"/>
-
-       
+        <class name="com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw"/>
+        
          </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
