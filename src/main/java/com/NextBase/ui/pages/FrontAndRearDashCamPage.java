@@ -18,7 +18,7 @@ public AddToCart click622GWBuyButton() {
 	}
 
 public AddToCart click522GWBuyButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-2e9e7a4c-d62f-4df2-8eb6-a4ed357840d4']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-cc93dc3f-1dda-4e84-9a8b-93b6dacaeb44']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new AddToCart(driver);
 	}
@@ -30,27 +30,27 @@ public CompareProductPage click622GWcompareButton() {
 	return new CompareProductPage(driver);
 	}
 public CompareProductPage click522GWcompareButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-b95d6875-bd83-4fae-a494-c73499466896']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-317139f8-3269-487a-9879-f2cb61795b0c']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new CompareProductPage(driver);
 	}
 public CompareProductPage click422GWcompareButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-a2aa799f-2bfc-4598-a9ee-9a2d8d819208']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-4bb152e4-ddec-4186-82ad-6d94b8783f99']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new CompareProductPage(driver);
 	}
 public CompareProductPage click322GWcompareButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-0a1c6cc4-ce6b-4f19-ab77-47f34df36aa6']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-10abf78e-9492-435d-ae18-95005c618f90']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new CompareProductPage(driver);
 	}
 public CompareProductPage click222GWcompareButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-cb840372-1c32-4b95-97f7-320d0a1e58f7']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-1aea7a29-7467-41df-acf9-12056886e8c5']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new CompareProductPage(driver);
 	}
 public CompareProductPage click122GWcompareButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-9b2514db-784f-4f78-b80b-908e9a1c689a']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-1ad27122-b78e-40db-8d04-4890d0237845']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new CompareProductPage(driver);
 	}
@@ -61,7 +61,7 @@ public PDPPage422GW click422GWViewDetails() {
 	}
 
 public PDPPage522GW click522GWViewDetails() {
-	WebElement findElement = driver.findElement(By.xpath("(//a[@id='s-353a1bb2-e51a-423d-bdfb-259dd4cc2fa3'])[1]"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-683f98f7-ae74-4121-8ff2-e53720333155']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new PDPPage522GW(driver);
 	}	
@@ -73,7 +73,7 @@ public PDPPage622GW click622GWViewDetails() {
 	}
 
 public AddToCart click422GWBuyButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-8d882769-f541-4bf6-a203-50faed8e5410']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-a34b09eb-7824-4f3f-bbce-c23564991762']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new AddToCart(driver);
 	}	
@@ -84,19 +84,19 @@ public RenewedDashCamPage ClickrenewedDashcam() {
 	return new RenewedDashCamPage(driver);
 }
 public AddToCart click322GWBuyButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-7d616493-9509-47bc-91fc-ae02e45a7b84']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-92c71ff2-cbaf-4c81-84c4-6199f5cebde5']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new AddToCart(driver);
 	}	
 
 public AddToCart click222GWBuyButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-9ad9ab3a-609d-4cc1-915e-adf4fd95d237']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-a5a20021-497b-4516-9c0f-f05079ea2d23']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new AddToCart(driver);
 	}	
 
 public AddToCart click122GWBuyButton() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-1b3f39d0-ca88-45fe-80b6-24b764262d9a']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-fc60d022-173c-4045-8761-6e502815afcd']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new AddToCart(driver);
 	}
@@ -108,7 +108,7 @@ public NextBaseukHomepage clickNextbaseHomepagebutton() {
 }
 
 public FrontAndRearDashCamPage Click622GWGalleryButton() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-9ceab9b3-4b77-49ba-ae71-e810a43d83db']//img[1]"));
+	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-fb38338e-77f8-403c-a01d-e71b10c1c711']//img[1]"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return this;
 }
@@ -130,25 +130,25 @@ public FrontAndRearDashCamPage Clickclosebutton() {
 	return this;
 }
 public PDPPage622GW Click622gwimage() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@class='shogun-image-link']//img[@class='shogun-image ']"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-43ce47b2-0ada-429f-b007-c304a7d804eb\"]/a/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new PDPPage622GW(driver);
 }
 
 public PDPPage322GW click322GWViewDetails() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-da5077ca-b07c-40ba-a559-ad9774d68be6']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-3b05bb9f-8600-4eb2-9ddb-5cc459518beb']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new PDPPage322GW(driver);
 	}
 
 public PDPPage222GW click222GWViewDetails() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-e75986c7-a012-497e-8517-4fd419261d5a']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-70673600-39d2-4ae9-8442-8613bfce1aeb']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new PDPPage222GW(driver);
 	}
 
 public PDPPage122GW click122GWViewDetails() {
-	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-e5d24ee1-0d4b-4e66-8f9e-27992045ea79']"));
+	WebElement findElement = driver.findElement(By.xpath("//a[@id='s-c0bce1f6-5cd5-4dac-8c3b-28ce4c5ea2ae']"));
 	driver.executeScript("arguments[0].click();", findElement);
 	return new PDPPage122GW(driver);
 	}
@@ -159,24 +159,24 @@ public PDPPage522GW Click522gwimage() {
 	return new PDPPage522GW(driver);
 }
 public PDPPage422GW Click422gwimage() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-997b8969-7677-43c5-b887-4c49cdb80ad1']//img[contains(@class,'shogun-lazyloaded')]"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-3e5284cc-6d53-4173-a773-697c8669b207\"]/a/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new PDPPage422GW(driver);
 }
 public PDPPage322GW Click322gwimage() throws InterruptedException {
 	Thread.sleep(3000);
-	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-e08ff478-7d77-4ae3-bd5f-7229372fae63\"]/a/img"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-e09bf0e7-826a-42a2-8a43-3ccb0861cfe6\"]/a/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new PDPPage322GW(driver);
 }
 public PDPPage222GW Click222gwimage() {
-	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-d44ec523-134d-4c5d-aa83-869cbc026327\"]/a/img"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-08427bdb-31d2-4efe-a189-c2fcadb65a4d\"]/a/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new PDPPage222GW(driver);
 }
 
 public PDPPage122GW Click122gwimage() {
-	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-5256ae5a-5dfd-4fd9-92be-5f6e4b7755de\"]/a/img"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-c7bd3666-5ca7-49d8-b4b7-7a426848af36\"]/a/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new PDPPage122GW(driver);
 }
