@@ -5,97 +5,13 @@
   <parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
   <test thread-count="2" verbose="5" name="Test(failed)(failed)" parallel="classes">
     <classes>
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
+      <class name="com.NextBase.ui.tests.NextBaseUKHomePage">
         <methods>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
-          <include name="runViewDetailsProduct222GW"/>
+          <include name="runNextBaseUKHomePage"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
-      <class name="com.NextBase.ui.tests.CompareProduct522GW">
-        <methods>
-          <include name="runCompareProduct"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.CompareProduct522GW -->
-      <class name="com.NextBase.ui.tests.UpgradeProductTC007">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-          <include name="runUpgradeProductTC007"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.UpgradeProductTC007 -->
-      <class name="com.NextBase.ui.tests.FrontAndReaDashCamImages">
-        <methods>
-          <include name="runFrontAndReaDashCamImages"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashCamImages -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct122GW">
-        <methods>
-          <include name="runViewDetailsProduc122GW"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct122GW -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct522GW">
-        <methods>
-          <include name="runViewDetailsProduct522GW"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct522GW -->
-      <class name="com.NextBase.ui.tests.FrontAndRear422GWCheckout">
-        <methods>
-          <include name="runFrontAndRear422GWCheckout"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear422GWCheckout -->
-      <class name="com.NextBase.ui.tests.FrontAndRear222GWCheckout">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="runFrontAndRear222GWCheckout"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear222GWCheckout -->
-      <class name="com.NextBase.ui.tests.FrontAndRear122GWCheckout">
-        <methods>
-          <include name="runFrontAndRear122GWCheckout"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear122GWCheckout -->
-      <class name="com.NextBase.ui.tests.FrontAndRearAddBundleTC002">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-          <include name="runFrontAndRearAddBundleTC002"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRearAddBundleTC002 -->
-      <class name="com.NextBase.ui.tests.FrontAndRear322GWCheckout">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="runFrontAndRear322GWCheckout"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FrontAndRear322GWCheckout -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct322GW">
-        <methods>
-          <include name="runViewDetailsProduct322GW"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct322GW -->
-      <class name="com.NextBase.ui.tests.SpecificationPageTC005">
-        <methods>
-          <include name="EndBrowser"/>
-          <include name="runFrontAndRearSpecificationTC005"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.SpecificationPageTC005 -->
+      </class> <!-- com.NextBase.ui.tests.NextBaseUKHomePage -->
     </classes>
   </test> <!-- Test(failed)(failed) -->
 </suite> <!-- Failed suite [Failed suite [NextbaseusTestCases]] -->

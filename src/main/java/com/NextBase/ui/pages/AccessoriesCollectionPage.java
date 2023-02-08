@@ -109,6 +109,10 @@ public MicroSDcard64GBPDP Click64GBMicroSDCardImages() {
 
 }
 
+public NextBaseukHomepage clicknextbaseukHomepage() {
+		WebElement findElement = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
+		driver.executeScript("arguments[0].click();", findElement);
+		return new NextBaseukHomepage(driver);
 
 
 
@@ -121,4 +125,7 @@ public MicroSDcard64GBPDP Click64GBMicroSDCardImages() {
 
 
 
-}
+
+
+
+}}

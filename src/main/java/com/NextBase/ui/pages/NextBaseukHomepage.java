@@ -120,10 +120,10 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", ele1);
 		return new PDPPage222GW(driver);
 	}
-	public PDPPage622GWSienna Click622siennaDashcamBuynow() {
+	public AccessoriesCollectionPage ClickViewRearDashCam() {
 		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-753081f4-1c97-418b-b968-700b14d6942e']"));
 		driver.executeScript("arguments[0].click();", ele1);
-		return new PDPPage622GWSienna(driver);
+		return new AccessoriesCollectionPage(driver);
 	}
 	public InsurancePage ClickLearnMore() {
 		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-f9e79bc1-de9c-4f6e-b557-6cc58ca3aef6']"));
