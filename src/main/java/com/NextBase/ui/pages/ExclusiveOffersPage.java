@@ -42,7 +42,7 @@ public class ExclusiveOffersPage extends projectSpecificMethod {
 	}	
 		public ExclusiveOffersPage verifyExclusiveOffersPageisDisplayed() throws InterruptedException {
 			
-			boolean displayed = driver.findElement(By.xpath("//h2[normalize-space()='Save big with our Exclusive Bundles.']")).isDisplayed();
+			boolean displayed = driver.findElement(By.xpath("//div[@id='s-4e4b1f96-e706-4692-bcee-7064ff96365f']//h2[@class='classyunicodedone']")).isDisplayed();
 			if (displayed) {
 				System.out.println("Exclusive OffersPage is Displayed");
 			}
@@ -63,7 +63,7 @@ public class ExclusiveOffersPage extends projectSpecificMethod {
 		}		
 		
 		public PDPPage622GWElitePackage Click622GWElitePackageImage() {
-			WebElement ele1 = driver.findElement(By.xpath("//a[@class='shogun-image-link exclusiveoffer_image_badge']//img[@class='shogun-image ']"));
+			WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-e8dd3771-af31-4d5d-8a63-9e7b0d2d829f\"]/a/img"));
 			driver.executeScript("arguments[0].click();", ele1);
 			return new PDPPage622GWElitePackage(driver);
 			}		
@@ -75,7 +75,7 @@ public class ExclusiveOffersPage extends projectSpecificMethod {
 			}	
 	
 		public PDPPage422GWFullPackage Click422GWFullPackageImage() {
-			WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-cc89d42f-aa87-4f81-bd6e-764db08b960c']//img[1]"));
+			WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-8025a694-f802-46a1-ad7b-0b24a016336b\"]/a/img"));
 			driver.executeScript("arguments[0].click();", ele1);
 			return new PDPPage422GWFullPackage(driver);
 			}	
