@@ -108,14 +108,14 @@ public NextBaseukHomepage clickNextbaseHomepagebutton() {
 }
 
 public FrontAndRearDashCamPage Click622GWGalleryButton() {
-	WebElement ele1 = driver.findElement(By.xpath("//div[@id='s-fb38338e-77f8-403c-a01d-e71b10c1c711']//img[1]"));
+	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-d642bf7f-88de-4edf-9690-d50dbb1964f5\"]/div/span/img"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return this;
 }
 
 public FrontAndRearDashCamPage VerifyC622GalleryImageIsDisplayed() throws InterruptedException {
 	Thread.sleep(2000);
-	 boolean displayed = driver.findElement(By.xpath("//div[@id='s-a6b6f90a-26c9-4cf8-accb-53719ba8c29e']//img[contains(@class,'shogun-lazyloaded')]")).isDisplayed();
+	 boolean displayed = driver.findElement(By.xpath("//*[@id=\"s-a6b6f90a-26c9-4cf8-accb-53719ba8c29e\"]/img")).isDisplayed();
 	if (displayed) 
 		System.out.println("622GalleryImageIsDisplayed");
 	

@@ -16,7 +16,7 @@ public class PDPPage622GW extends projectSpecificMethod {
 	
 public PDPPage622GW verifyPDPPage622GWisDisplayed() throws InterruptedException {
 		
-		boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='All eyeson theroad']")).isDisplayed();
+		boolean displayed = driver.findElement(By.xpath("//div[@id='s-778a9f59-58b8-429e-ac9d-41be0ba91564']//h2[@class='classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("PDPPage622GWisDisplayed");
 		}

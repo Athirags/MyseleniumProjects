@@ -2,12 +2,12 @@
 <testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
   <reporter-output>
   </reporter-output>
-  <suite name="Failed suite [NextbaseusTestCases]" duration-ms="28513" started-at="2023-02-15T09:24:51 IST" finished-at="2023-02-15T09:25:19 IST">
+  <suite name="Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]" duration-ms="41097" started-at="2023-03-01T09:55:08 IST" finished-at="2023-03-01T09:55:49 IST">
     <groups>
     </groups>
-    <test name="Test(failed)" duration-ms="28513" started-at="2023-02-15T09:24:51 IST" finished-at="2023-02-15T09:25:19 IST">
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct122GW">
-        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@4bb4de6a]" name="StartBrowser" is-config="true" duration-ms="9034" started-at="2023-02-15T09:24:51 IST" finished-at="2023-02-15T09:25:00 IST">
+    <test name="Test(failed)(failed)(failed)" duration-ms="41097" started-at="2023-03-01T09:55:08 IST" finished-at="2023-03-01T09:55:49 IST">
+      <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage">
+        <test-method status="PASS" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@4bb4de6a]" name="StartBrowser" is-config="true" duration-ms="20760" started-at="2023-03-01T09:55:08 IST" finished-at="2023-03-01T09:55:29 IST">
           <params>
             <param index="0">
               <value>
@@ -23,15 +23,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method status="PASS" signature="runViewDetailsProduc122GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@4bb4de6a]" name="runViewDetailsProduc122GW" duration-ms="19240" started-at="2023-02-15T09:25:00 IST" finished-at="2023-02-15T09:25:19 IST">
+        <test-method status="PASS" signature="runFrontAndRear622gwGalleryAndImage()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@4bb4de6a]" name="runFrontAndRear622gwGalleryAndImage" duration-ms="20093" started-at="2023-03-01T09:55:29 IST" finished-at="2023-03-01T09:55:49 IST">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runViewDetailsProduc122GW -->
-        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct122GW@4bb4de6a]" name="EndBrowser" is-config="true" duration-ms="196" started-at="2023-02-15T09:25:19 IST" finished-at="2023-02-15T09:25:19 IST">
+        </test-method> <!-- runFrontAndRear622gwGalleryAndImage -->
+        <test-method status="PASS" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@4bb4de6a]" name="EndBrowser" is-config="true" duration-ms="207" started-at="2023-03-01T09:55:49 IST" finished-at="2023-03-01T09:55:49 IST">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct122GW -->
-    </test> <!-- Test(failed) -->
-  </suite> <!-- Failed suite [NextbaseusTestCases] -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage -->
+    </test> <!-- Test(failed)(failed)(failed) -->
+  </suite> <!-- Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]] -->
 </testng-results>

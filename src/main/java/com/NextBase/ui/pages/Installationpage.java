@@ -11,7 +11,7 @@ public class Installationpage extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 public Installationpage verify622GWinstallationpageisDisplayed() throws InterruptedException {
 		
-		boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Setup & install guide']")).isDisplayed();
+		boolean displayed = driver.findElement(By.xpath("//div[@id='s-dfe1bf1b-2955-41f9-b662-01079e367f11']//h3[@class='classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("622 GW installation page is displayed");
 		}
