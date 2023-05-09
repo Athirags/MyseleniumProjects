@@ -5,6 +5,7 @@ import java.time.Duration;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterMethod;
@@ -25,9 +26,14 @@ public class projectSpecificMethod {
 	@BeforeMethod
 public void StartBrowser( String browserName,String url) 
 	{
-	if(	browserName.equals("Chrome")){
-			WebDriverManager.chromedriver().setup();
-            driver = new ChromeDriver();}
+		if(browserName.equalsIgnoreCase("Chrome"))
+		{
+				WebDriverManager.chromedriver().setup();
+				 ChromeOptions options = new ChromeOptions();
+					options.addArguments("--remote-allow-origins=*");
+					driver = new ChromeDriver(options);
+	          
+	            }
 	else if(browserName.equals("Edge")) {
 		WebDriverManager.edgedriver().setup();
 	    driver = new EdgeDriver();
@@ -35,7 +41,7 @@ public void StartBrowser( String browserName,String url)
 	driver.manage().window().maximize();
 	driver.get(url);
     driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-    driver.findElement(By.xpath("//button[text()='Accept All Cookies']")).click();
+    driver.findElement(By.xpath("//button[text()='Aceptar todas las cookies']")).click();
 	}
 	@AfterMethod
 	public void EndBrowser() {	

@@ -4,13 +4,14 @@ import org.testng.annotations.Test;
 
 import com.NextBase.ui.base.projectSpecificMethod;
 import com.NextBase.ui.pages.FrontAndRearDashCamPage;
-import com.NextBase.ui.pages.NextBaseukHomepage;
+import com.NextBase.ui.pages.NextBaseGlobalNZHomepage;
 
 public class ViewDetailsProduct622GW extends projectSpecificMethod {
 	@Test
 	public void runViewDetailsProduct622GW() throws InterruptedException{
 		
-		new FrontAndRearDashCamPage(driver).click622GWViewDetails().verifyPDPPage622GWisDisplayed().click622GWBuybuttoninPDPpage().clickAddTocartButton().clickCheckoutButton();
+		new NextBaseGlobalNZHomepage(driver).ClickFrontAndRearDashCamMenu().click622GWViewDetails().verifyPDPPage622GWisDisplayed().click622GWHowtoBuybutton();
+	
 		
 	}
 }

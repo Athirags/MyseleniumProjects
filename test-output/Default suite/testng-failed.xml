@@ -3,13 +3,13 @@
 <suite guice-stage="DEVELOPMENT" name="Failed suite [Default suite]">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.NextBase.ui.tests.CompareProduct522GW">
+      <class name="com.NextBase.ui.tests.FooterAssistance">
         <methods>
-          <include name="runCompareProduct"/>
+          <include name="runFooterAssistance"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.CompareProduct522GW -->
+      </class> <!-- com.NextBase.ui.tests.FooterAssistance -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

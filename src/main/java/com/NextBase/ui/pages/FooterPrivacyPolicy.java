@@ -12,7 +12,7 @@ public class FooterPrivacyPolicy extends projectSpecificMethod {
 	
 	public FooterPrivacyPolicy Verifyprivacypolicypageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Legal and Privacy Policies']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//h1[@class='zn-heading classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("privacy policy page is displayed");
 		}
@@ -20,7 +20,7 @@ public class FooterPrivacyPolicy extends projectSpecificMethod {
 		}
 	
 	public CookiePolicyPage clickFooterCookiePolicy() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Cookie Policy']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[text()=\"Política de cookies\"]"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new CookiePolicyPage(driver);
 		}

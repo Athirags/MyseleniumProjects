@@ -12,7 +12,7 @@ public class DashCamFeaturesPage extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 		public DashCamFeaturesPage verifyDashCamFeaturesPageisDisplayed() throws InterruptedException {
 			
-			boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Dash Cam Features']")).isDisplayed();
+			boolean displayed = driver.findElement(By.xpath("//div[@class='shogun-heading-component']//h2[@class='classyunicodedone']")).isDisplayed();
 			if (displayed) {
 				System.out.println("DashCam FeaturesPage is Displayed");
 			}

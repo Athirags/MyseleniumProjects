@@ -11,20 +11,22 @@ public class AssistanceContactUs extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 	public AssistanceContactUs VerifyContactUSPageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Get in touch']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//h1[@class='fnt-b font-weight-bld fnt-size classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("ContactusPage is Displayed");
 		}
 		return this;
 		}
+	
 
-
-	public DeliveryReturnsAndReplacemntpage clickFooterDelivery() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Delivery, Returns & Repairs']"));
-		driver.executeScript("arguments[0].click();", findElement);
-		return new DeliveryReturnsAndReplacemntpage(driver);
+	
+	
+	public WarrantyInformationPage clickFooterWarrantyInformation() throws InterruptedException {
+		Thread.sleep(3000);
+		WebElement findElement3 = driver.findElement(By.xpath("//a[@href='/mx/help-and-support/warranty-information/']"));
+		driver.executeScript("arguments[0].click();", findElement3);
+		return new WarrantyInformationPage(driver);
 		}
-
 
 
 

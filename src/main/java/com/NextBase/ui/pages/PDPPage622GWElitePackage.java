@@ -24,10 +24,10 @@ public class PDPPage622GWElitePackage extends projectSpecificMethod {
 		return new iframe(driver);
 		}
 	
-	public NextBaseukHomepage clicknextpagehomepage() {
+	public NextBaseGlobalNZHomepage clicknextpagehomepage() {
 		WebElement findElement = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
 		driver.executeScript("arguments[0].click();", findElement);
-		return new NextBaseukHomepage(driver);
+		return new NextBaseGlobalNZHomepage(driver);
 		}
 	public ExclusiveOffersPage clickexclusiveOffersPage() {
 		WebElement findElement = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Exclusive Offers']"));

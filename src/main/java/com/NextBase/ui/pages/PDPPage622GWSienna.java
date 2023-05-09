@@ -18,11 +18,11 @@ public PDPPage622GWSienna verifyPDPPage622GWSiennaisDisplayed() throws Interrupt
 		}
 		return this;
 		}
-public NextBaseukHomepage clicknextbasehomepagebutton() throws InterruptedException {
+public NextBaseGlobalNZHomepage clicknextbasehomepagebutton() throws InterruptedException {
 		
 		WebElement ele1 = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
 		driver.executeScript("arguments[0].click();", ele1);
-		return new NextBaseukHomepage(driver);
+		return new NextBaseGlobalNZHomepage(driver);
 		}
 	
 		

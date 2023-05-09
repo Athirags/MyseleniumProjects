@@ -11,7 +11,7 @@ public class AssistanceProductSupport extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 	public AssistanceProductSupport VerifyHelpandResourcePageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Help & Resources']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//h1[@class='blog-support classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("HelpandResourcePageisdisplayed(");
 		}
@@ -21,7 +21,7 @@ public class AssistanceProductSupport extends projectSpecificMethod {
 	
 	public DashCam622gwSupportPage click622GWdashCamSupport() throws InterruptedException {
 		
-		WebElement ele1 = driver.findElement(By.xpath("(//img[contains(@class,'someimage')])[12]"));
+		WebElement ele1 = driver.findElement(By.xpath("(//a[contains(text(),'Soporte de la Dash Cam 622GW')])[2]"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new DashCam622gwSupportPage(driver);
 		}
@@ -29,12 +29,12 @@ public class AssistanceProductSupport extends projectSpecificMethod {
 
 public DashCam322gwSupportPage click322GWdashCamSupport() throws InterruptedException {
 		
-		WebElement ele1 = driver.findElement(By.xpath("(//img[@class='someimage'])[17]"));
+		WebElement ele1 =  driver.findElement(By.xpath("(//a[text()=\"Soporte de la Dash Cam 322GW\"])[2]"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new DashCam322gwSupportPage(driver);
 		}
 
-public FrontAndRearDashCamPage clickSeries2() throws InterruptedException {
+public FrontAndRearDashCamPage DasCams() throws InterruptedException {
 	WebElement ele1 = driver.findElement(By.xpath("//button[normalize-space()='Dash Cams']"));
 
 	driver.executeScript("arguments[0].click();", ele1);
@@ -43,7 +43,7 @@ public FrontAndRearDashCamPage clickSeries2() throws InterruptedException {
 
 public EasySetUpPage clickfootersetupinstallguide() throws InterruptedException {
 	
-	WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Setup & Install Guide']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/setup-install-guide/']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new EasySetUpPage(driver);
 	}

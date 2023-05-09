@@ -12,7 +12,7 @@ public class NewsPage extends projectSpecificMethod {
 	
 	public NewsPage Verifynewspageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='UK Highway Code Changes 2022']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//h1[@class='banner-title classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("news  page is displayed");
 		}
@@ -20,7 +20,7 @@ public class NewsPage extends projectSpecificMethod {
 		}
 	
 	public PressAndMedia clickFooterpressandmedia() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Press & Media']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[@href='/mx/press-media/']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new PressAndMedia(driver);
 		}

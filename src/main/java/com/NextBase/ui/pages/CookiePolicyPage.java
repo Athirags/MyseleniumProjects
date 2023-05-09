@@ -12,7 +12,7 @@ public class CookiePolicyPage extends projectSpecificMethod {
 	
 	public CookiePolicyPage Verifycookiepolicypageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//b[normalize-space()='Cookie Policy']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//b[text()='Política de cookies']")).isDisplayed();
 		if (displayed) {
 			System.out.println("Cookiepolicy page is displayed");
 		}
@@ -20,7 +20,7 @@ public class CookiePolicyPage extends projectSpecificMethod {
 		}
 	
 	public CookiePolicyPage clickFooterManageCookie() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Manage Cookie']"));
+		WebElement findElement = driver.findElement(By.xpath("//li[@class='navigationlist manage-cookie-footer-hide']//a"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return this;
 		}
@@ -47,7 +47,7 @@ public class CookiePolicyPage extends projectSpecificMethod {
 	
 	
 	public TermsAndCondition clickFooterTermsAndCondition() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Terms and Conditions']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[text()=\"Términos y condiciones\"]"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new TermsAndCondition(driver);
 		}

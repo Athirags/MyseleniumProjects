@@ -12,7 +12,7 @@ public class DriversClub extends projectSpecificMethod {
 	
 	public DriversClub VerifyDriversClubpageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Drivers Club']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("(//h1[@class='classyunicodedone'])[2]")).isDisplayed();
 		if (displayed) {
 			System.out.println("Drivers club page is displayed");
 		}
@@ -20,7 +20,7 @@ public class DriversClub extends projectSpecificMethod {
 		}
 	
 	public FooterPrivacyPolicy clickFooterPrivacyPolicy() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Privacy Policy']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[text()='Política de privacidad']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new FooterPrivacyPolicy(driver);
 		}

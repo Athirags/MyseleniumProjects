@@ -34,6 +34,36 @@ public class CartPage extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", ele1);
 		return new CheckoutPage(driver);
 		}
+	public CartPage clickCheckoutButtonforpopup() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Check out']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return  this;
+		}
+	
+	public CartPage Verify222dashcamwithrearcampopupmessageisdisplayed() throws InterruptedException {
+		
+		 boolean displayed = driver.findElement(By.xpath("//div[@id='swal2-html-container']//li[@class='content-here']")).isDisplayed();
+		 if (displayed) {
+			
+		}
+			System.out.println("222 Dashcam is not compatible with rear/cabin view cam");
+		
+		
+		return this;
+		}
+	public CartPage clickcancelpopup() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//button[@class='swal2-cancel swal2-styled']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
+	public CartPage clickcontinuepopup() throws InterruptedException {
+		Thread.sleep(2000);
+		WebElement ele1 = driver.findElement(By.xpath("//button[@class='sweet-ok']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return this;
+		}
 	public CartPage clickUpgradeButton() throws InterruptedException {
 		Thread.sleep(2000);
 		WebElement ele1 = driver.findElement(By.xpath("//button[normalize-space()='Upgrade']"));
@@ -48,11 +78,12 @@ public class CartPage extends projectSpecificMethod {
 		
 		return this;
 		}
-	public AccessoriesCollectionPage ClickAccessories() {
-		WebElement ele1 = driver.findElement(By.xpath("(//a[@aria-label='Accessories'][normalize-space()='Accessories'])[1]"));
-		driver.executeScript("arguments[0].click();", ele1);
-		return new AccessoriesCollectionPage(driver);
 	
-	}
+	public FrontAndRearDashCamPage clickFrontAndRearCam() {
+		WebElement ele1 = driver.findElement(By.xpath("/html/body/header[1]/div[1]/div/div/div[2]/div/nav/ul[1]/li[4]"));
+		
+		driver.executeScript("arguments[0].click();", ele1);
+		return new FrontAndRearDashCamPage(driver);
+		}
 	
 }

@@ -12,7 +12,7 @@ public class TermsAndCondition extends projectSpecificMethod {
 	
 	public TermsAndCondition VerifyTermsandconditionpageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//div[@class='zn-element zn-lg']//h1[@class='classyunicodedone']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("(//h1[@class='classyunicodedone'])[2]")).isDisplayed();
 		if (displayed) 
 			System.out.println("Terms And Condition Page is displayed");
 		

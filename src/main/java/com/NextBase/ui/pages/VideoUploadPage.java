@@ -19,9 +19,9 @@ public class VideoUploadPage extends projectSpecificMethod {
 		return this;
 		}
 	
-	public NextBaseukHomepage clicknextpagehomepage() {
+	public NextBaseGlobalNZHomepage clicknextpagehomepage() {
 		WebElement findElement = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
 		driver.executeScript("arguments[0].click();", findElement);
-		return new NextBaseukHomepage(driver);
+		return new NextBaseGlobalNZHomepage(driver);
 		}
 }

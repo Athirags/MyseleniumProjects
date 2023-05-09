@@ -2,16 +2,16 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite thread-count="2" guice-stage="DEVELOPMENT" verbose="5" name="Failed suite [Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]]" parallel="classes">
   <parameter name="browserName" value="Chrome"/>
-  <parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
+  <parameter name="URL" value="https://global.nextbase.com/mx"/>
   <test thread-count="2" verbose="5" name="Test(failed)(failed)(failed)(failed)" parallel="classes">
     <classes>
-      <class name="com.NextBase.ui.tests.NextBaseUKHomePage">
+      <class name="com.NextBase.ui.tests.AccessoriesImages">
         <methods>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
-          <include name="runNextBaseUKHomePage"/>
+          <include name="runAccessoriesImages"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.NextBaseUKHomePage -->
+      </class> <!-- com.NextBase.ui.tests.AccessoriesImages -->
     </classes>
   </test> <!-- Test(failed)(failed)(failed)(failed) -->
 </suite> <!-- Failed suite [Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]] -->

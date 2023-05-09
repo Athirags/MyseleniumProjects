@@ -2,11 +2,11 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="NextbaseusTestCases" verbose="5">
  <parameter name="browserName" value="Chrome"/>
-<parameter name="URL" value="https://nextbase.co.uk/dash-cams"/>
+<parameter name="URL" value="https://global.nextbase.com/mx"/>
   <test thread-count="2" name="Test" >
     <classes>
          
-        <class name="com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw"/>
+        <class name="com.NextBase.ui.tests.SpecificationPageTC005"/>
         
          </classes>
   </test> <!-- Test -->

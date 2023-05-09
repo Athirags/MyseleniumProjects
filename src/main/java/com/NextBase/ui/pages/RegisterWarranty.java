@@ -12,7 +12,7 @@ public class RegisterWarranty extends projectSpecificMethod {
 	
 	public RegisterWarranty VerifyRegisterWarrantyPageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Register Warranty']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//h1[@class='zn-heading classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("Register WarrantyPage is displayed");
 		}

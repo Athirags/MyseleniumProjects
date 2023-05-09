@@ -106,14 +106,14 @@ public class CompareProductPage extends projectSpecificMethod {
 	
 	public PDPPage622GW click622GwLearnMore() throws InterruptedException {
 		
-		WebElement ele1 = driver.findElement(By.xpath("(//a[contains(text(),'Learn more')])[1]"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Más información']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new PDPPage622GW(driver);
 		}
 	
 	public CompareProductPage verifyCompareProductPageisDisplayed() throws InterruptedException {
 		
-		boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Compare products']")).isDisplayed();
+		boolean displayed = driver.findElement(By.xpath("(//h1[@class='bg-grad-cmp cmp-textcs classyunicodedone'])[1]")).isDisplayed();
 		if (displayed) {
 			System.out.println("CompareProductPageisDisplayed");
 		}
@@ -128,10 +128,15 @@ public ExclusiveOffersPage clickFooterExclusiveOffers() throws InterruptedExcept
 		}
 public FrontAndRearDashCamPage clickFrontAndRearDashcam() throws InterruptedException {
 	
-	WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams'][normalize-space()='Front & Rear Dash Cams']"));
+	WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new FrontAndRearDashCamPage(driver);
 	}
+public  DashCamFeaturesPage ClickOnfeatures() {
+	WebElement ele1 = driver.findElement(By.xpath("//a[text()=\"Características\"]"));
+	driver.executeScript("arguments[0].click();", ele1);
+	return new DashCamFeaturesPage(driver);
+}
 	
 	
 }

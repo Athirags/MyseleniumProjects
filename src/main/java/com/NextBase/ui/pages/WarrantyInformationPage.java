@@ -12,7 +12,7 @@ public class WarrantyInformationPage extends projectSpecificMethod {
 	
 	public WarrantyInformationPage VerifyWarrantyInformationPageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Warranty Information']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//div[@class='zn-element zn-lg']//h1[@class='classyunicodedone']")).isDisplayed();
 		if (displayed) {
 			System.out.println("Warranty Information Page is dsiplayed");
 		}
@@ -20,7 +20,7 @@ public class WarrantyInformationPage extends projectSpecificMethod {
 		}
 	
 	public RegisterWarranty clickFooterRegisterwarranty() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Register Warranty']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[@href='/mx/help-and-support/warranty/']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new RegisterWarranty(driver);
 		}

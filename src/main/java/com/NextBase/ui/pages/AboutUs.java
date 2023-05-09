@@ -12,7 +12,7 @@ public class AboutUs extends projectSpecificMethod {
 	
 	public AboutUs VerifyAboutuspageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//h3[normalize-space()='About Us']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//*[@id=\"znid-578208792167\"]/div/h3")).isDisplayed();
 		if (displayed) 
 			System.out.println("About us page is displayed");
 		
@@ -20,7 +20,7 @@ public class AboutUs extends projectSpecificMethod {
 		}
 	
 	public NewsPage clickFooterNews() {
-		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='News']"));
+		WebElement findElement = driver.findElement(By.xpath("//a[text()=\"Noticias\"]"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new NewsPage(driver);
 		}

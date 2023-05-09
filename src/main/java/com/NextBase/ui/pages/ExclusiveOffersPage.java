@@ -55,10 +55,10 @@ public class ExclusiveOffersPage extends projectSpecificMethod {
 			return new  DashCamFeaturesPage(driver); 		
 		
 		}	
-		public NextBaseukHomepage ClicknextBaseHomePage() {
+		public NextBaseGlobalNZHomepage ClicknextBaseHomePage() {
 			WebElement ele1 = driver.findElement(By.xpath("//div[@class='header-logo1 header-logo--center headerlogosection']//a"));
 			driver.executeScript("arguments[0].click();", ele1);
-			return new NextBaseukHomepage(driver);		
+			return new NextBaseGlobalNZHomepage(driver);		
 		
 		}		
 		

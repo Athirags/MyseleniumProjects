@@ -7,8 +7,8 @@ import org.openqa.selenium.remote.RemoteWebDriver;
 
 import com.NextBase.ui.base.projectSpecificMethod;
 
-public class NextBaseukHomepage extends projectSpecificMethod {
-	public NextBaseukHomepage (RemoteWebDriver inWardDriver) {
+public class NextBaseGlobalNZHomepage extends projectSpecificMethod {
+	public NextBaseGlobalNZHomepage (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 	public LoginPage ClickLoginSymbol() {
 		WebElement ele1 = driver.findElement(By.xpath("//i[@class='fontello-icon icon-user']"));
@@ -17,18 +17,34 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		}
 	
 	public FrontAndRearDashCamPage ClickSeeDashCam() {
-		WebElement ele1 = driver.findElement(By.xpath("(//a[normalize-space()='See Dash Cams'])[1]"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-51f5e4eb-200e-42f1-93a9-f03665a308e0']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new FrontAndRearDashCamPage(driver);
+	}
+	public FrontAndRearDashCamPage ClickLearnmore() {
+		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-42062e60-3d1c-4851-a462-896f9bcdafdc']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new FrontAndRearDashCamPage(driver);
+	}
+	
+	public PDPPage222GW ClickViewthedashcam() {
+		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-314110e7-2e18-4b8c-a36f-6ab04d1c001e']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new PDPPage222GW(driver);
+	}
+	public AccessoriesCollectionPage ClickViewreardashcamdashcam() {
+		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-85468244-e5a0-479f-82d2-97a6bd57e4a0']"));
+		driver.executeScript("arguments[0].click();", ele1);
+		return new AccessoriesCollectionPage(driver);
 	}
 	public FrontAndRearDashCamPage ClickFrontAndRearDashCamMenu() {
-		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams'][normalize-space()='Front & Rear Dash Cams']"));
+		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new FrontAndRearDashCamPage(driver);
 	}
 	
 	
-	public NextBaseukHomepage ClickSerchButton() {
+	public NextBaseGlobalNZHomepage ClickSerchButton() {
 		WebElement ele1 = driver.findElement(By.xpath("//button[@id='quick-search-expand']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		
@@ -49,13 +65,13 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 	
 	}
 	public AccessoriesCollectionPage ClickAccessories() {
-		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Accessories'][normalize-space()='Accessories']"));
+		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Accessories']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AccessoriesCollectionPage(driver);
 	
 	}
-	public NextBaseukHomepage ClickAssistance() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[@aria-label='Assistance']"));
+	public NextBaseGlobalNZHomepage ClickAssistance() {
+		WebElement ele1 = driver.findElement(By.xpath("//a[@aria-label='Asistencia']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return this;
 		
@@ -63,13 +79,13 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 	
 
 	public AssistanceContactUs ClickContactUs() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[contains(@class,'navPage-subMenu-action navPages-action dropdown-item classyunicodedone')][normalize-space()='Contact Us']"));
+		WebElement ele1 = driver.findElement(By.xpath("//div[@aria-hidden='false']//div//div//div//a[@aria-label='Dash Cams'][normalize-space()='Contacto']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AssistanceContactUs(driver);
 	}
 
 	public EasySetUpPage ClickEasySetUpinstallguideGuide() {
-		WebElement ele1 = driver.findElement(By.xpath("(//a[contains(@class,'navPage-subMenu-action navPages-action dropdown-item classyunicodedone')][normalize-space()='Setup Install Guide'])[1]"));
+		WebElement ele1 = driver.findElement(By.xpath("//div[contains(@class,'header-center1 centeralignitem')]//div[3]//div[1]//a[1]"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new EasySetUpPage(driver);
 	}
@@ -79,24 +95,24 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		return new FrontAndRearDashCamPage(driver);
 }
 	public AssistanceProductSupport ClickFooterProductsupport() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Product Support']"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/help-and-support/']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AssistanceProductSupport(driver);
 }	
 	
 	public BussinessAndFleetDashCamPage ClickFooterFleet() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='Fleet']"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/business-fleet/']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new BussinessAndFleetDashCamPage(driver);
 	}
 	public AboutUs ClickFooterAboutus() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[normalize-space()='About Us']"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/about/']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AboutUs(driver);	
 	}
 
 	public AssistanceProductSupport Clicksupport() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[contains(@class,'navPage-subMenu-action navPages-action dropdown-item classyunicodedone')][normalize-space()='Support']"));
+		WebElement ele1 = driver.findElement(By.xpath("//div[@class='navigation-menu']//div[1]//div[1]//div[1]//div[1]//a[1]"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AssistanceProductSupport(driver);	
 	}
@@ -121,7 +137,7 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		return new PDPPage222GW(driver);
 	}
 	public AccessoriesCollectionPage ClickViewRearDashCam() {
-		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-753081f4-1c97-418b-b968-700b14d6942e']"));
+		WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-85468244-e5a0-479f-82d2-97a6bd57e4a0']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AccessoriesCollectionPage(driver);
 	}
@@ -135,7 +151,7 @@ public class NextBaseukHomepage extends projectSpecificMethod {
 		driver.executeScript("arguments[0].click();", ele1);
 		return new VideoUploadPage(driver);
 	}
-	public NextBaseukHomepage ClickStartArrowButton() {
+	public NextBaseGlobalNZHomepage ClickStartArrowButton() {
 		WebElement ele1 = driver.findElement(By.xpath("//i[@class='fa fa-angle-right']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return this;

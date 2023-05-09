@@ -11,7 +11,7 @@ public class PressAndMedia extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 	public PressAndMedia VerifyPressandmediaisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//b[normalize-space()='Press & Media']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//b[text()=\"Prensa y medios de comunicación\"]")).isDisplayed();
 		if (displayed) {
 			System.out.println("press and media page is displayed");
 		}
@@ -19,7 +19,7 @@ public class PressAndMedia extends projectSpecificMethod {
 		}
 	
 	public DriversClub clickDriversClub() {
-		WebElement findElement = driver.findElement(By.xpath("//a[contains(text(),'Drivers’ Club')]"));
+		WebElement findElement = driver.findElement(By.xpath("//a[text()='Club de conductores']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new DriversClub(driver);
 		}

@@ -11,17 +11,16 @@ public class SpecificationPage extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 public SpecificationPage verify522GWSpecificationpageisDisplayed() throws InterruptedException {
 		
-		boolean displayed = driver.findElement(By.xpath("//h2[normalize-space()='At a glance']")).isDisplayed();
+		boolean displayed = driver.findElement(By.xpath("//h2[normalize-space()='De un vistazo']")).isDisplayed();
 		if (displayed) {
 			System.out.println("522GW Specification Page is displayed ");
 		}
 		return this;
 		}
 	
-public AddToCart click522GWBuybuttoninPDPpage() throws InterruptedException {
-	
-	WebElement ele1 = driver.findElement(By.xpath("(//a[@id='buyNow'])[2]"));
-	driver.executeScript("arguments[0].click();", ele1);
+public AddToCart click522GWHowtoBuybuttoninPDPpage() throws InterruptedException {
+	Thread.sleep(3000);
+	WebElement ele1 = driver.findElement(By.xpath("//div[@class='prizeInstalment_desktop_container']//a[@id='buyNow']"));
 	return new AddToCart(driver);
 	}
 		

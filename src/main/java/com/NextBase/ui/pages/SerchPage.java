@@ -14,7 +14,7 @@ public class SerchPage extends projectSpecificMethod {
 	
 public SerchPage verifyserchoption()
 {
-	boolean displayed = driver.findElement(By.xpath("//h1[normalize-space()='Search']")).isDisplayed();
+	boolean displayed = driver.findElement(By.xpath("//h1[@class='hero-heading mb-12 bank-font createcs classyunicodedone']")).isDisplayed();
 	if (displayed) {
 		System.out.println("Serched item is displayed");
 	}

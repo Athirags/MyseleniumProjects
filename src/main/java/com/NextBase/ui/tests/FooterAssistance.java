@@ -3,19 +3,18 @@ package com.NextBase.ui.tests;
 import org.testng.annotations.Test;
 
 import com.NextBase.ui.base.projectSpecificMethod;
-import com.NextBase.ui.pages.NextBaseukHomepage;
+import com.NextBase.ui.pages.NextBaseGlobalNZHomepage;
 
 public class FooterAssistance extends projectSpecificMethod {
 	@Test
 	public void runFooterAssistance() throws InterruptedException{
 		
-		new NextBaseukHomepage(driver).ClickFooterProductsupport()
+		new NextBaseGlobalNZHomepage(driver).ClickFooterProductsupport()
 		.VerifyHelpandResourcePageisdisplayed().clickfootersetupinstallguide()
 		.VerifySetUpandInstallGuidePage().clickfootercontact().VerifyContactUSPageisdisplayed()
 		
-		.clickFooterDelivery().VerifyDeliveryPageisdisplayed().clickFooterWarrantyInformation()
-		.VerifyWarrantyInformationPageisdisplayed()
-		.clickFooterRegisterwarranty().VerifyRegisterWarrantyPageisdisplayed().clickklarnafaq().Verifyklarnafaqpageisdisplayed();
+		.clickFooterWarrantyInformation().VerifyWarrantyInformationPageisdisplayed()
+		.clickFooterRegisterwarranty().VerifyRegisterWarrantyPageisdisplayed();
 	
 		
 	}

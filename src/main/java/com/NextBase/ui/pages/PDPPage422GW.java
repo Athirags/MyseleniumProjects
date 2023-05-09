@@ -11,21 +11,21 @@ public class PDPPage422GW extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 public PDPPage422GW verify422GWPDPpageidDisplayed() throws InterruptedException {
 		
-	boolean displayed = driver.findElement(By.xpath("//h2[normalize-space()='Ask Alexa']")).isDisplayed();
+	boolean displayed = driver.findElement(By.xpath("(//h2[@class='classyunicodedone'])[2]")).isDisplayed();
 	if (displayed) {
 		System.out.println("422GW PDP Page is displayed ");
 	}
 	return this;
 	}
-	public AddToCart click422GWBuybuttoninPDPpage() throws InterruptedException {
-		
-		WebElement ele1 = driver.findElement(By.xpath("(//a[@id='buyNow'])[2]"));
+	public AddToCart click422GWHowtoBuybuttoninPDPpage() throws InterruptedException {
+		Thread.sleep(5000);
+		WebElement ele1 = driver.findElement(By.xpath("//div[@class='prizeInstalment_desktop_container']//a[@id='buyNow']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new AddToCart(driver);
 		}
 	public FrontAndRearDashCamPage clickfrontandrearbutton() throws InterruptedException {
 		
-		WebElement ele1 = driver.findElement(By.xpath("//a[@class='navPages-action classyunicodedone'][normalize-space()='Front & Rear Dash Cams']"));
+		WebElement ele1 = driver.findElement(By.xpath("//ul[@class='navPages-list centeralignitem']//a[@aria-label='Front & Rear Dash Cams']"));
 		driver.executeScript("arguments[0].click();", ele1);
 		return new FrontAndRearDashCamPage(driver);
 		}

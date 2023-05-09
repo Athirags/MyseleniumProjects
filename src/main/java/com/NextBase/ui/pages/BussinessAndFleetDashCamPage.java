@@ -11,7 +11,7 @@ public class BussinessAndFleetDashCamPage extends projectSpecificMethod {
 		this.driver=inWardDriver;}
 	public BussinessAndFleetDashCamPage Verifybussinessandfleetpageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//b[normalize-space()='Fleet Dash Cam']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//b[text()=\"Cámara de control de flotas\"]")).isDisplayed();
 		if (displayed) {
 			System.out.println("bussiness and fleetpage is displayed");
 		}
