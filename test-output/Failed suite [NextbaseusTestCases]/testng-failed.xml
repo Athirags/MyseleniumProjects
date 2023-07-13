@@ -5,13 +5,55 @@
   <parameter name="URL" value="https://global.nextbase.com/mx"/>
   <test thread-count="2" parallel="classes" name="Test(failed)(failed)" verbose="5">
     <classes>
-      <class name="com.NextBase.ui.tests.AccessoriesImages">
+      <class name="com.NextBase.ui.tests.FooterAssistance">
+        <methods>
+          <include name="runFooterAssistance"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterAssistance -->
+      <class name="com.NextBase.ui.tests.FooterLearnAndShop">
         <methods>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
-          <include name="runAccessoriesImages"/>
+          <include name="runFooterLearnAndShop"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.AccessoriesImages -->
+      </class> <!-- com.NextBase.ui.tests.FooterLearnAndShop -->
+      <class name="com.NextBase.ui.tests.FooterBussiness">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runFooterBussiness"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterBussiness -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runViewDetailsProduct222GW"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
+      <class name="com.NextBase.ui.tests.CompareProduct622GW">
+        <methods>
+          <include name="runCompareProductTC003"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.CompareProduct622GW -->
+      <class name="com.NextBase.ui.tests.FooterCompany">
+        <methods>
+          <include name="runFooterCompany"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FooterCompany -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct122GW">
+        <methods>
+          <include name="runViewDetailsProduc122GW"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct122GW -->
     </classes>
   </test> <!-- Test(failed)(failed) -->
 </suite> <!-- Failed suite [Failed suite [NextbaseusTestCases]] -->

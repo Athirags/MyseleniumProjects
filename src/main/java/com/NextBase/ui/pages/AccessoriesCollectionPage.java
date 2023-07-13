@@ -36,7 +36,7 @@ public CabinviewCamPDP ClickCabinViewCameraViewDetails() {
 	return new CabinviewCamPDP(driver);
 	}
 public CabinviewCamPDP ClickCabinviewCameraImage() {
-	WebElement ele1 = driver.findElement(By.xpath("(//img[contains(@class,'shogun-image')])[15]"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/modules/cabin-view-camera/']//img[contains(@class,'shogun-image')]"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CabinviewCamPDP(driver);
 	}
