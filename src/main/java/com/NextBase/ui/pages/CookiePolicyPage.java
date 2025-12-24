@@ -12,7 +12,7 @@ public class CookiePolicyPage extends projectSpecificMethod {
 	
 	public CookiePolicyPage Verifycookiepolicypageisdisplayed() throws InterruptedException {
 		
-		 boolean displayed = driver.findElement(By.xpath("//b[text()='Política de cookies']")).isDisplayed();
+		 boolean displayed = driver.findElement(By.xpath("//b[normalize-space()='Política de cookies']")).isDisplayed();
 		if (displayed) {
 			System.out.println("Cookiepolicy page is displayed");
 		}
@@ -20,7 +20,7 @@ public class CookiePolicyPage extends projectSpecificMethod {
 		}
 	
 	public CookiePolicyPage clickFooterManageCookie() {
-		WebElement findElement = driver.findElement(By.xpath("//li[@class='navigationlist manage-cookie-footer-hide']//a"));
+		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Gestionar Cookie']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return this;
 		}

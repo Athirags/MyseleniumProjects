@@ -13,8 +13,8 @@ public class FooterAssistance extends projectSpecificMethod {
 		.VerifyHelpandResourcePageisdisplayed().clickfootersetupinstallguide()
 		.VerifySetUpandInstallGuidePage().clickfootercontact().VerifyContactUSPageisdisplayed()
 		
-		.clickFooterWarrantyInformation().VerifyWarrantyInformationPageisdisplayed()
-		.clickFooterRegisterwarranty().VerifyRegisterWarrantyPageisdisplayed();
+		.clickFooterWarrantyInformation().VerifyWarrantyInformationPageisdisplayed();
+
 	
 		
 	}

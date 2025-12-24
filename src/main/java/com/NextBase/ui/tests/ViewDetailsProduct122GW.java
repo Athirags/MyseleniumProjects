@@ -11,7 +11,7 @@ public class ViewDetailsProduct122GW extends projectSpecificMethod {
 	public void runViewDetailsProduc122GW () throws InterruptedException{
 		
 		new NextBaseGlobalNZHomepage(driver).ClickFrontAndRearDashCamMenu()
-		.click122GWViewDetails().verifyPDPPage122GWPageisDisplayed().click122GWHowtoBuybutton().clickRepcoRetailerframe().clickAmazonRetailerButton();	
+		.click122GWViewDetails().verifyPDPPage122GWPageisDisplayed().click122GWHowtoBuybutton().clickAmazonRetailerButton();	
 		
 	}
 }

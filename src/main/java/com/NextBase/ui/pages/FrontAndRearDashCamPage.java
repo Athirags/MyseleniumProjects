@@ -10,7 +10,7 @@ import com.NextBase.ui.base.projectSpecificMethod;
 public class FrontAndRearDashCamPage extends projectSpecificMethod {
 	
 	public FrontAndRearDashCamPage click4KIC() {
-		WebElement findElement = driver.findElement(By.xpath("//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[contains(@class,'shogun-lazyloaded')]"));
+		WebElement findElement = driver.findElement(By.xpath("//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[@class='shogun-image shogun-lazyloaded']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return this;
 		}

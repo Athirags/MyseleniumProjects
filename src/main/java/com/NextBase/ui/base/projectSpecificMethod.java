@@ -7,6 +7,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.remote.RemoteWebDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
@@ -34,10 +35,12 @@ public void StartBrowser( String browserName,String url)
 					driver = new ChromeDriver(options);
 	          
 	            }
-	else if(browserName.equals("Edge")) {
-		WebDriverManager.edgedriver().setup();
-	    driver = new EdgeDriver();
-	}
+		else if(browserName.equals("Edge")) {
+			WebDriverManager.edgedriver().setup();
+			EdgeOptions options = new EdgeOptions();
+			options.addArguments("--remote-allow-origins=*");
+		    driver = new EdgeDriver(options);
+		}
 	driver.manage().window().maximize();
 	driver.get(url);
     driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
@@ -45,7 +48,7 @@ public void StartBrowser( String browserName,String url)
 	}
 	@AfterMethod
 	public void EndBrowser() {	
-		driver.close();
+	driver.close();
 	}
 @DataProvider(name="getData")
 public String[][] getData() throws IOException {

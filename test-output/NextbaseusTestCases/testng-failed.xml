@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite thread-count="2" parallel="classes" name="Failed suite [NextbaseusTestCases]" guice-stage="DEVELOPMENT" verbose="5">
-  <parameter name="browserName" value="Chrome"/>
+  <parameter name="browserName" value="Edge"/>
   <parameter name="URL" value="https://global.nextbase.com/mx"/>
   <test thread-count="2" parallel="classes" name="Test(failed)" verbose="5">
     <classes>
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
+      <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage">
         <methods>
+          <include name="runFrontAndRear622gwGalleryAndImage"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
-          <include name="runViewDetailsProduct222GW"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage -->
       <class name="com.NextBase.ui.tests.FrontAndReaDashCamImages">
         <methods>
           <include name="runFrontAndReaDashCamImages"/>
@@ -19,20 +19,20 @@
           <include name="StartBrowser"/>
         </methods>
       </class> <!-- com.NextBase.ui.tests.FrontAndReaDashCamImages -->
-      <class name="com.NextBase.ui.tests.AssistanceSupportTC016">
+      <class name="com.NextBase.ui.tests.FrontAndReaDashIcons">
         <methods>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-          <include name="runAssistanceSupportTC016"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.AssistanceSupportTC016 -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct122GW">
-        <methods>
-          <include name="runViewDetailsProduc122GW"/>
+          <include name="runFrontAndReaDashIcons"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct122GW -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashIcons -->
+      <class name="com.NextBase.ui.tests.SerchTC014">
+        <methods>
+          <include name="runSerchTC0TC014"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.SerchTC014 -->
       <class name="com.NextBase.ui.tests.FooterLearnAndShop">
         <methods>
           <include name="EndBrowser"/>
@@ -54,6 +54,20 @@
           <include name="runFooterBussiness"/>
         </methods>
       </class> <!-- com.NextBase.ui.tests.FooterBussiness -->
+      <class name="com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runCompareProduct422gw322gw222gw122gw"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct322GW">
+        <methods>
+          <include name="runViewDetailsProduct322GW"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct322GW -->
       <class name="com.NextBase.ui.tests.ViewDetailsProduct622GW">
         <methods>
           <include name="EndBrowser"/>
@@ -61,6 +75,34 @@
           <include name="runViewDetailsProduct622GW"/>
         </methods>
       </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct622GW -->
+      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAccessoriesAndViewDetailsTC014"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014 -->
+      <class name="com.NextBase.ui.tests.InstallationPageTC006">
+        <methods>
+          <include name="runInstallationPageTC006"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
+      <class name="com.NextBase.ui.tests.AssistanceSupportTC016">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAssistanceSupportTC016"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AssistanceSupportTC016 -->
+      <class name="com.NextBase.ui.tests.AccessoriesImages">
+        <methods>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+          <include name="runAccessoriesImages"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.AccessoriesImages -->
       <class name="com.NextBase.ui.tests.FooterCompany">
         <methods>
           <include name="runFooterCompany"/>
@@ -68,13 +110,6 @@
           <include name="StartBrowser"/>
         </methods>
       </class> <!-- com.NextBase.ui.tests.FooterCompany -->
-      <class name="com.NextBase.ui.tests.FooterAssistance">
-        <methods>
-          <include name="runFooterAssistance"/>
-          <include name="EndBrowser"/>
-          <include name="StartBrowser"/>
-        </methods>
-      </class> <!-- com.NextBase.ui.tests.FooterAssistance -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [NextbaseusTestCases] -->

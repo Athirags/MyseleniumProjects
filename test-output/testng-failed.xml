@@ -1,24 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite thread-count="2" parallel="classes" name="Failed suite [Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]]" guice-stage="DEVELOPMENT" verbose="5">
-  <parameter name="browserName" value="Chrome"/>
+<suite thread-count="2" parallel="classes" name="Failed suite [Failed suite [NextbaseusTestCases]]" guice-stage="DEVELOPMENT" verbose="5">
+  <parameter name="browserName" value="Edge"/>
   <parameter name="URL" value="https://global.nextbase.com/mx"/>
-  <test thread-count="2" parallel="classes" name="Test(failed)(failed)(failed)(failed)" verbose="5">
+  <test thread-count="2" parallel="classes" name="Test(failed)(failed)" verbose="5">
     <classes>
-      <class name="com.NextBase.ui.tests.FooterCompany">
+      <class name="com.NextBase.ui.tests.SerchTC014">
         <methods>
-          <include name="runFooterCompany"/>
+          <include name="runSerchTC0TC014"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.FooterCompany -->
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
+      </class> <!-- com.NextBase.ui.tests.SerchTC014 -->
+      <class name="com.NextBase.ui.tests.InstallationPageTC006">
         <methods>
+          <include name="runInstallationPageTC006"/>
           <include name="EndBrowser"/>
           <include name="StartBrowser"/>
-          <include name="runViewDetailsProduct222GW"/>
         </methods>
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
+      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
+      <class name="com.NextBase.ui.tests.FrontAndReaDashIcons">
+        <methods>
+          <include name="runFrontAndReaDashIcons"/>
+          <include name="EndBrowser"/>
+          <include name="StartBrowser"/>
+        </methods>
+      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashIcons -->
     </classes>
-  </test> <!-- Test(failed)(failed)(failed)(failed) -->
-</suite> <!-- Failed suite [Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]] -->
+  </test> <!-- Test(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [NextbaseusTestCases]] -->

@@ -10,33 +10,33 @@ public class AccessoriesCollectionPage extends projectSpecificMethod {
 	public AccessoriesCollectionPage (RemoteWebDriver inWardDriver) {
 		this.driver=inWardDriver;}
 public RearWindowCampdp ClickRearWindowCamViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-ddeeff44-078c-430e-bcc7-dfc437c38934']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-c80d3e15-e539-4997-b077-190e4de0afcc']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearWindowCampdp(driver);
 	}
 public RearWindowCampdp ClickRearWindowCamImage() {
-	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-59f870d5-eeb9-426a-8505-34b8f1108f88\"]/a/img"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/modules/rear-window-camera/']//img[@class='shogun-image ']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearWindowCampdp(driver);
 	}
 public RearViewCameraPDP ClickRearViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-f6a43583-feae-4885-92bd-bf45043f7e1a']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-e6256e00-142b-49e4-82ab-ed67bc123c03']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearViewCameraPDP(driver);
 	}
 public RearViewCameraPDP ClickRearViewCameraImage() {
-	WebElement ele1 = driver.findElement(By.xpath("//*[@id=\"s-dc5622a0-93b5-454f-ba0a-da804a375391\"]/a/img"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/modules/rear-view-camera/']//img[@class='shogun-image ']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new RearViewCameraPDP(driver);
 	}
 
 public CabinviewCamPDP ClickCabinViewCameraViewDetails() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-5304301c-cb0f-4caa-8da9-3ee36fe5d21b']"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@id='s-55621931-8659-4862-9f5c-ba7eb5b42efe']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CabinviewCamPDP(driver);
 	}
 public CabinviewCamPDP ClickCabinviewCameraImage() {
-	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/modules/cabin-view-camera/']//img[contains(@class,'shogun-image')]"));
+	WebElement ele1 = driver.findElement(By.xpath("//a[@href='/mx/modules/cabin-view-camera/']//img[@class='shogun-image ']"));
 	driver.executeScript("arguments[0].click();", ele1);
 	return new CabinviewCamPDP(driver);
 	}

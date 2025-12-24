@@ -20,7 +20,7 @@ public class FooterPrivacyPolicy extends projectSpecificMethod {
 		}
 	
 	public CookiePolicyPage clickFooterCookiePolicy() {
-		WebElement findElement = driver.findElement(By.xpath("//a[text()=\"Política de cookies\"]"));
+		WebElement findElement = driver.findElement(By.xpath("//a[normalize-space()='Política de cookies']"));
 		driver.executeScript("arguments[0].click();", findElement);
 		return new CookiePolicyPage(driver);
 		}

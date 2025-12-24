@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
+<testng-results ignored="0" total="15" passed="12" failed="3" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-07-12T12:49:00 IST" name="Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]]" finished-at="2023-07-12T12:49:58 IST" duration-ms="57890">
+  <suite started-at="2023-11-29T13:30:16 IST" name="Failed suite [NextbaseusTestCases]" finished-at="2023-11-29T13:38:05 IST" duration-ms="469054">
     <groups>
     </groups>
-    <test started-at="2023-07-12T12:49:00 IST" name="Test(failed)(failed)(failed)" finished-at="2023-07-12T12:49:58 IST" duration-ms="57890">
-      <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW">
-        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@5149d738]" started-at="2023-07-12T12:49:00 IST" name="StartBrowser" finished-at="2023-07-12T12:49:10 IST" duration-ms="9808" status="PASS">
+    <test started-at="2023-11-29T13:30:16 IST" name="Test(failed)" finished-at="2023-11-29T13:38:05 IST" duration-ms="469054">
+      <class name="com.NextBase.ui.tests.AssistanceSupportTC016">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.AssistanceSupportTC016@7a35b0f5]" started-at="2023-11-29T13:35:33 IST" name="StartBrowser" finished-at="2023-11-29T13:35:56 IST" duration-ms="22948" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Chrome]]>
+                <![CDATA[Edge]]>
               </value>
             </param>
             <param index="1">
@@ -23,78 +23,21 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method signature="runViewDetailsProduct222GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@5149d738]" started-at="2023-07-12T12:49:10 IST" name="runViewDetailsProduct222GW" finished-at="2023-07-12T12:49:58 IST" duration-ms="47899" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchElementException">
-            <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//iframe[@class='addtocartpopup']"}
-  (Session info: chrome=114.0.5735.199)
-For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
-Build info: version: '4.0.0', revision: '3a21814679'
-System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.8', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [828635be692790cc8f862fa631239217, findElement {using=xpath, value=//iframe[@class='addtocartpopup']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\Athira\AppData\Loc...}, goog:chromeOptions: {debuggerAddress: localhost:59435}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:59435/devtoo..., se:cdpVersion: 114.0.5735.199, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 828635be692790cc8f862fa631239217]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//iframe[@class='addtocartpopup']"}
-  (Session info: chrome=114.0.5735.199)
-For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
-Build info: version: '4.0.0', revision: '3a21814679'
-System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.8', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [828635be692790cc8f862fa631239217, findElement {using=xpath, value=//iframe[@class='addtocartpopup']}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\Athira\AppData\Loc...}, goog:chromeOptions: {debuggerAddress: localhost:59435}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:59435/devtoo..., se:cdpVersion: 114.0.5735.199, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 828635be692790cc8f862fa631239217
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:164)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:139)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:559)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:162)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:383)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:375)
-at com.NextBase.ui.pages.PDPPage222GW.clickRepcoRetailerframe(PDPPage222GW.java:35)
-at com.NextBase.ui.tests.ViewDetailsProduct222GW.runViewDetailsProduct222GW(ViewDetailsProduct222GW.java:14)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:566)
-at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
-at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
-at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
-at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
-at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
-at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
-at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
-at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
-at java.base/java.lang.Thread.run(Thread.java:834)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+        <test-method signature="runAssistanceSupportTC016()[pri:0, instance:com.NextBase.ui.tests.AssistanceSupportTC016@7a35b0f5]" started-at="2023-11-29T13:35:56 IST" name="runAssistanceSupportTC016" finished-at="2023-11-29T13:37:09 IST" duration-ms="73165" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runViewDetailsProduct222GW -->
-        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct222GW@5149d738]" started-at="2023-07-12T12:49:58 IST" name="EndBrowser" finished-at="2023-07-12T12:49:58 IST" duration-ms="132" status="PASS">
+        </test-method> <!-- runAssistanceSupportTC016 -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.AssistanceSupportTC016@7a35b0f5]" started-at="2023-11-29T13:37:09 IST" name="EndBrowser" finished-at="2023-11-29T13:37:09 IST" duration-ms="502" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
-      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct222GW -->
-      <class name="com.NextBase.ui.tests.FooterCompany">
-        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FooterCompany@60099951]" started-at="2023-07-12T12:49:00 IST" name="StartBrowser" finished-at="2023-07-12T12:49:12 IST" duration-ms="11441" status="PASS">
+      </class> <!-- com.NextBase.ui.tests.AssistanceSupportTC016 -->
+      <class name="com.NextBase.ui.tests.FooterLearnAndShop">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FooterLearnAndShop@5f049ea1]" started-at="2023-11-29T13:32:03 IST" name="StartBrowser" finished-at="2023-11-29T13:32:19 IST" duration-ms="15687" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Chrome]]>
+                <![CDATA[Edge]]>
               </value>
             </param>
             <param index="1">
@@ -106,29 +49,107 @@ at java.base/java.lang.Thread.run(Thread.java:834)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- StartBrowser -->
-        <test-method signature="runFooterCompany()[pri:0, instance:com.NextBase.ui.tests.FooterCompany@60099951]" started-at="2023-07-12T12:49:12 IST" name="runFooterCompany" finished-at="2023-07-12T12:49:53 IST" duration-ms="40944" status="FAIL">
+        <test-method signature="runFooterLearnAndShop()[pri:0, instance:com.NextBase.ui.tests.FooterLearnAndShop@5f049ea1]" started-at="2023-11-29T13:32:19 IST" name="runFooterLearnAndShop" finished-at="2023-11-29T13:32:42 IST" duration-ms="23092" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runFooterLearnAndShop -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FooterLearnAndShop@5f049ea1]" started-at="2023-11-29T13:32:42 IST" name="EndBrowser" finished-at="2023-11-29T13:32:42 IST" duration-ms="154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FooterLearnAndShop -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct622GW">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@8458f04]" started-at="2023-11-29T13:34:17 IST" name="StartBrowser" finished-at="2023-11-29T13:34:30 IST" duration-ms="12828" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runViewDetailsProduct622GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@8458f04]" started-at="2023-11-29T13:34:30 IST" name="runViewDetailsProduct622GW" finished-at="2023-11-29T13:35:11 IST" duration-ms="40740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduct622GW -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct622GW@8458f04]" started-at="2023-11-29T13:35:11 IST" name="EndBrowser" finished-at="2023-11-29T13:35:11 IST" duration-ms="301" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct622GW -->
+      <class name="com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@7526515b]" started-at="2023-11-29T13:30:16 IST" name="StartBrowser" finished-at="2023-11-29T13:30:37 IST" duration-ms="21413" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runFrontAndRear622gwGalleryAndImage()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@7526515b]" started-at="2023-11-29T13:30:37 IST" name="runFrontAndRear622gwGalleryAndImage" finished-at="2023-11-29T13:31:08 IST" duration-ms="30512" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runFrontAndRear622gwGalleryAndImage -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage@7526515b]" started-at="2023-11-29T13:31:08 IST" name="EndBrowser" finished-at="2023-11-29T13:31:09 IST" duration-ms="1236" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndRear622gwGalleryAndImage -->
+      <class name="com.NextBase.ui.tests.FrontAndReaDashIcons">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashIcons@3ba987b8]" started-at="2023-11-29T13:31:09 IST" name="StartBrowser" finished-at="2023-11-29T13:31:25 IST" duration-ms="15831" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runFrontAndReaDashIcons()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashIcons@3ba987b8]" started-at="2023-11-29T13:31:25 IST" name="runFrontAndReaDashIcons" finished-at="2023-11-29T13:31:41 IST" duration-ms="15934" status="FAIL">
           <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//li[@class='navigationlist manage-cookie-footer-hide']//a"}
-  (Session info: chrome=114.0.5735.199)
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[@class='shogun-image shogun-lazyloaded']"}
+  (Session info: MicrosoftEdge=119.0.2151.93)
 For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
 Build info: version: '4.0.0', revision: '3a21814679'
-System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.8', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [40cd6670d5fe20d5b162967a46a0694b, findElement {using=xpath, value=//li[@class='navigationlist manage-cookie-footer-hide']//a}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\Athira\AppData\Loc...}, goog:chromeOptions: {debuggerAddress: localhost:59434}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:59434/devtoo..., se:cdpVersion: 114.0.5735.199, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 40cd6670d5fe20d5b162967a46a0694b]]>
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [f145e8bc1aeec6bb8c561bdbd1ae8b92, findElement {using=xpath, value=//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[@class='shogun-image shogun-lazyloaded']}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:55703}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:55703/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f145e8bc1aeec6bb8c561bdbd1ae8b92]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//li[@class='navigationlist manage-cookie-footer-hide']//a"}
-  (Session info: chrome=114.0.5735.199)
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[@class='shogun-image shogun-lazyloaded']"}
+  (Session info: MicrosoftEdge=119.0.2151.93)
 For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
 Build info: version: '4.0.0', revision: '3a21814679'
-System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.8', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [40cd6670d5fe20d5b162967a46a0694b, findElement {using=xpath, value=//li[@class='navigationlist manage-cookie-footer-hide']//a}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 114.0.5735.199, chrome: {chromedriverVersion: 114.0.5735.90 (386bc09e8f4f..., userDataDir: C:\Users\Athira\AppData\Loc...}, goog:chromeOptions: {debuggerAddress: localhost:59434}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:59434/devtoo..., se:cdpVersion: 114.0.5735.199, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 40cd6670d5fe20d5b162967a46a0694b
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [f145e8bc1aeec6bb8c561bdbd1ae8b92, findElement {using=xpath, value=//div[@id='s-e575cb93-ded5-4a82-8ee4-54ed9c843c83']//div//img[@class='shogun-image shogun-lazyloaded']}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:55703}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:55703/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f145e8bc1aeec6bb8c561bdbd1ae8b92
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -144,8 +165,8 @@ at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(Elemen
 at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:383)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:375)
-at com.NextBase.ui.pages.CookiePolicyPage.clickFooterManageCookie(CookiePolicyPage.java:23)
-at com.NextBase.ui.tests.FooterCompany.runFooterCompany(FooterCompany.java:16)
+at com.NextBase.ui.pages.FrontAndRearDashCamPage.click4KIC(FrontAndRearDashCamPage.java:13)
+at com.NextBase.ui.tests.FrontAndReaDashIcons.runFrontAndReaDashIcons(FrontAndReaDashIcons.java:12)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -166,12 +187,386 @@ at java.base/java.lang.Thread.run(Thread.java:834)
           </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
+        </test-method> <!-- runFrontAndReaDashIcons -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashIcons@3ba987b8]" started-at="2023-11-29T13:31:41 IST" name="EndBrowser" finished-at="2023-11-29T13:31:41 IST" duration-ms="267" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashIcons -->
+      <class name="com.NextBase.ui.tests.InstallationPageTC006">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@68c9133c]" started-at="2023-11-29T13:35:11 IST" name="StartBrowser" finished-at="2023-11-29T13:35:27 IST" duration-ms="16313" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runInstallationPageTC006()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@68c9133c]" started-at="2023-11-29T13:35:27 IST" name="runInstallationPageTC006" finished-at="2023-11-29T13:36:13 IST" duration-ms="45798" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
+            <message>
+              <![CDATA[stale element reference: stale element not found
+  (Session info: MicrosoftEdge=119.0.2151.93)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#stale_element_reference
+Build info: version: '4.0.0', revision: '3a21814679'
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [8e16991d59c94a5e2098cca033d121b7, isElementDisplayed {id=2CCD89F6975272539933BDA59F5C1876_element_7667}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:57567}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57567/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: msedge on WINDOWS (8e16991d59c94a5e2098cca033d121b7)] -> xpath: //div[@id='s-dfe1bf1b-2955-41f9-b662-01079e367f11']//h3[@class='classyunicodedone']]
+Session ID: 8e16991d59c94a5e2098cca033d121b7]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=119.0.2151.93)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#stale_element_reference
+Build info: version: '4.0.0', revision: '3a21814679'
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [8e16991d59c94a5e2098cca033d121b7, isElementDisplayed {id=2CCD89F6975272539933BDA59F5C1876_element_7667}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:57567}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57567/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: msedge on WINDOWS (8e16991d59c94a5e2098cca033d121b7)] -> xpath: //div[@id='s-dfe1bf1b-2955-41f9-b662-01079e367f11']//h3[@class='classyunicodedone']]
+Session ID: 8e16991d59c94a5e2098cca033d121b7
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:164)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:139)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:559)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:251)
+at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:307)
+at com.NextBase.ui.pages.Installationpage.verify622GWinstallationpageisDisplayed(Installationpage.java:14)
+at com.NextBase.ui.tests.InstallationPageTC006.runInstallationPageTC006(InstallationPageTC006.java:13)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+at java.base/java.lang.Thread.run(Thread.java:834)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runInstallationPageTC006 -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.InstallationPageTC006@68c9133c]" started-at="2023-11-29T13:36:13 IST" name="EndBrowser" finished-at="2023-11-29T13:36:15 IST" duration-ms="1930" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.InstallationPageTC006 -->
+      <class name="com.NextBase.ui.tests.FrontAndReaDashCamImages">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@2d901eb0]" started-at="2023-11-29T13:30:16 IST" name="StartBrowser" finished-at="2023-11-29T13:30:35 IST" duration-ms="18766" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runFrontAndReaDashCamImages()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@2d901eb0]" started-at="2023-11-29T13:30:35 IST" name="runFrontAndReaDashCamImages" finished-at="2023-11-29T13:32:03 IST" duration-ms="88744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runFrontAndReaDashCamImages -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FrontAndReaDashCamImages@2d901eb0]" started-at="2023-11-29T13:32:03 IST" name="EndBrowser" finished-at="2023-11-29T13:32:04 IST" duration-ms="507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FrontAndReaDashCamImages -->
+      <class name="com.NextBase.ui.tests.ViewDetailsProduct322GW">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@606e4010]" started-at="2023-11-29T13:33:38 IST" name="StartBrowser" finished-at="2023-11-29T13:33:48 IST" duration-ms="10112" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runViewDetailsProduct322GW()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@606e4010]" started-at="2023-11-29T13:33:48 IST" name="runViewDetailsProduct322GW" finished-at="2023-11-29T13:34:17 IST" duration-ms="28465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runViewDetailsProduct322GW -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.ViewDetailsProduct322GW@606e4010]" started-at="2023-11-29T13:34:17 IST" name="EndBrowser" finished-at="2023-11-29T13:34:17 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.ViewDetailsProduct322GW -->
+      <class name="com.NextBase.ui.tests.FooterBussiness">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FooterBussiness@5afa3c9]" started-at="2023-11-29T13:32:42 IST" name="StartBrowser" finished-at="2023-11-29T13:32:51 IST" duration-ms="8384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runFooterBussiness()[pri:0, instance:com.NextBase.ui.tests.FooterBussiness@5afa3c9]" started-at="2023-11-29T13:32:51 IST" name="runFooterBussiness" finished-at="2023-11-29T13:33:00 IST" duration-ms="9459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runFooterBussiness -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FooterBussiness@5afa3c9]" started-at="2023-11-29T13:33:00 IST" name="EndBrowser" finished-at="2023-11-29T13:33:01 IST" duration-ms="293" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.FooterBussiness -->
+      <class name="com.NextBase.ui.tests.FooterCompany">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.FooterCompany@2cb4893b]" started-at="2023-11-29T13:37:09 IST" name="StartBrowser" finished-at="2023-11-29T13:37:21 IST" duration-ms="11217" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runFooterCompany()[pri:0, instance:com.NextBase.ui.tests.FooterCompany@2cb4893b]" started-at="2023-11-29T13:37:21 IST" name="runFooterCompany" finished-at="2023-11-29T13:38:05 IST" duration-ms="43933" status="PASS">
+          <reporter-output>
+          </reporter-output>
         </test-method> <!-- runFooterCompany -->
-        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FooterCompany@60099951]" started-at="2023-07-12T12:49:53 IST" name="EndBrowser" finished-at="2023-07-12T12:49:53 IST" duration-ms="218" status="PASS">
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.FooterCompany@2cb4893b]" started-at="2023-11-29T13:38:05 IST" name="EndBrowser" finished-at="2023-11-29T13:38:05 IST" duration-ms="181" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- EndBrowser -->
       </class> <!-- com.NextBase.ui.tests.FooterCompany -->
-    </test> <!-- Test(failed)(failed)(failed) -->
-  </suite> <!-- Failed suite [Failed suite [Failed suite [NextbaseusTestCases]]] -->
+      <class name="com.NextBase.ui.tests.AccessoriesImages">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.AccessoriesImages@5e2c3d18]" started-at="2023-11-29T13:36:15 IST" name="StartBrowser" finished-at="2023-11-29T13:36:32 IST" duration-ms="16849" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runAccessoriesImages()[pri:0, instance:com.NextBase.ui.tests.AccessoriesImages@5e2c3d18]" started-at="2023-11-29T13:36:32 IST" name="runAccessoriesImages" finished-at="2023-11-29T13:37:38 IST" duration-ms="66006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runAccessoriesImages -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.AccessoriesImages@5e2c3d18]" started-at="2023-11-29T13:37:38 IST" name="EndBrowser" finished-at="2023-11-29T13:37:38 IST" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.AccessoriesImages -->
+      <class name="com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw@18271936]" started-at="2023-11-29T13:33:01 IST" name="StartBrowser" finished-at="2023-11-29T13:33:14 IST" duration-ms="13675" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runCompareProduct422gw322gw222gw122gw()[pri:0, instance:com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw@18271936]" started-at="2023-11-29T13:33:14 IST" name="runCompareProduct422gw322gw222gw122gw" finished-at="2023-11-29T13:34:17 IST" duration-ms="63120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runCompareProduct422gw322gw222gw122gw -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw@18271936]" started-at="2023-11-29T13:34:17 IST" name="EndBrowser" finished-at="2023-11-29T13:34:18 IST" duration-ms="381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.CompareProduct422gw322gw222gw122gw -->
+      <class name="com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014@48075da3]" started-at="2023-11-29T13:34:18 IST" name="StartBrowser" finished-at="2023-11-29T13:34:32 IST" duration-ms="14146" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runAccessoriesAndViewDetailsTC014()[pri:0, instance:com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014@48075da3]" started-at="2023-11-29T13:34:32 IST" name="runAccessoriesAndViewDetailsTC014" finished-at="2023-11-29T13:35:33 IST" duration-ms="60710" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runAccessoriesAndViewDetailsTC014 -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014@48075da3]" started-at="2023-11-29T13:35:33 IST" name="EndBrowser" finished-at="2023-11-29T13:35:33 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.AccessoriesAndViewDetailsTC014 -->
+      <class name="com.NextBase.ui.tests.SerchTC014">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.SerchTC014@3f191845]" started-at="2023-11-29T13:31:41 IST" name="StartBrowser" finished-at="2023-11-29T13:31:53 IST" duration-ms="11565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runSerchTC0TC014()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@3f191845]" started-at="2023-11-29T13:31:53 IST" name="runSerchTC0TC014" finished-at="2023-11-29T13:32:03 IST" duration-ms="10566" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='quick-search-expand']"}
+  (Session info: MicrosoftEdge=119.0.2151.93)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.0.0', revision: '3a21814679'
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [568f88f8dd04ebbffc337da5ab0f05e2, findElement {using=xpath, value=//button[@id='quick-search-expand']}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:56000}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:56000/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 568f88f8dd04ebbffc337da5ab0f05e2]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='quick-search-expand']"}
+  (Session info: MicrosoftEdge=119.0.2151.93)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.0.0', revision: '3a21814679'
+System info: host: 'LAPTOP-S4L69DTE', ip: '192.168.20.5', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.18'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [568f88f8dd04ebbffc337da5ab0f05e2, findElement {using=xpath, value=//button[@id='quick-search-expand']}]
+Capabilities {acceptInsecureCerts: false, browserName: msedge, browserVersion: 119.0.2151.93, fedcm:accounts: true, javascriptEnabled: true, ms:edgeOptions: {debuggerAddress: localhost:56000}, msedge: {msedgedriverVersion: 119.0.2151.93 (423ba9baf131..., userDataDir: C:\Users\Athira\AppData\Loc...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:56000/devtoo..., se:cdpVersion: 119.0.2151.93, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 568f88f8dd04ebbffc337da5ab0f05e2
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:164)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:139)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:559)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:162)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:383)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:375)
+at com.NextBase.ui.pages.NextBaseGlobalNZHomepage.ClickSerchButton(NextBaseGlobalNZHomepage.java:48)
+at com.NextBase.ui.tests.SerchTC014.runSerchTC0TC014(SerchTC014.java:13)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1128)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:628)
+at java.base/java.lang.Thread.run(Thread.java:834)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runSerchTC0TC014 -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.SerchTC014@3f191845]" started-at="2023-11-29T13:32:03 IST" name="EndBrowser" finished-at="2023-11-29T13:32:03 IST" duration-ms="316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.SerchTC014 -->
+      <class name="com.NextBase.ui.tests.CompareProduct622GW">
+        <test-method is-config="true" signature="StartBrowser(java.lang.String,java.lang.String)[pri:0, instance:com.NextBase.ui.tests.CompareProduct622GW@72cc7e6f]" started-at="2023-11-29T13:32:04 IST" name="StartBrowser" finished-at="2023-11-29T13:32:19 IST" duration-ms="15399" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://global.nextbase.com/mx]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartBrowser -->
+        <test-method signature="runCompareProductTC003()[pri:0, instance:com.NextBase.ui.tests.CompareProduct622GW@72cc7e6f]" started-at="2023-11-29T13:32:19 IST" name="runCompareProductTC003" finished-at="2023-11-29T13:33:38 IST" duration-ms="78924" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runCompareProductTC003 -->
+        <test-method is-config="true" signature="EndBrowser()[pri:0, instance:com.NextBase.ui.tests.CompareProduct622GW@72cc7e6f]" started-at="2023-11-29T13:33:38 IST" name="EndBrowser" finished-at="2023-11-29T13:33:38 IST" duration-ms="225" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EndBrowser -->
+      </class> <!-- com.NextBase.ui.tests.CompareProduct622GW -->
+    </test> <!-- Test(failed) -->
+  </suite> <!-- Failed suite [NextbaseusTestCases] -->
 </testng-results>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="NextbaseusTestCases" verbose="5">
- <parameter name="browserName" value="Chrome"/>
+ <parameter name="browserName" value="Edge"/>
 <parameter name="URL" value="https://global.nextbase.com/mx"/>
   <test thread-count="2" name="Test" >
     <classes>
          
-        <class name="com.NextBase.ui.tests.SpecificationPageTC005"/>
+        <class name="com.NextBase.ui.tests.ViewDetailsProduct222GW"/>
         
          </classes>
   </test> <!-- Test -->
